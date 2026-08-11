@@ -87,32 +87,40 @@ JSON
 RESP=$(curl -sf -X POST http://127.0.0.1:8001/release_task \
   -H 'Content-Type: application/json' -d "$TASK_JSON")
 echo "  task: $(echo "$RESP" | head -c 200)"
-TASK_ID=$(echo "$RESP" | python3 -c 'import json,sys; print(json.load(sys.stdin)["data"].get("task_id", ""))')
+TASK_ID=$(echo "$RESP" | python3 -c 'import json,sys; print(json.load(sys.stdin)["data"]["task_id"])')
 [ -n "$TASK_ID" ] || { echo "❌ no task_id:"; echo "$RESP"; exit 1; }
 
-# ── 4. Poll until done (status 1 = success) ─────────────
-for i in $(seq 1 60); do
+# ── 4. Poll until done (status 1 = success, 2 = failed) ──
+# NOTE: body key must be task_id_list (NOT task_ids), and the
+# response wraps a LIST: data[0].status / data[0].result (JSON string).
+for i in $(seq 1 120); do
   sleep 15
   Q=$(curl -sf -X POST http://127.0.0.1:8001/query_result \
     -H 'Content-Type: application/json' \
-    -d "{\"task_ids\": [\"$TASK_ID\"]}" || echo "")
+    -d "{\"task_id_list\": [\"$TASK_ID\"]}" || echo "")
   STATUS=$(echo "$Q" | python3 -c 'import json,sys
 try:
   d=json.load(sys.stdin)
-  print(d["data"]["results"][0].get("status", ""))
+  items=d.get("data") or []
+  print(items[0].get("status","") if items else "")
 except Exception: print("")' 2>/dev/null || echo "")
   echo "  [${i}] status=$STATUS"
   [ "$STATUS" = "1" ] && break
-  [ "$STATUS" = "2" ] && { echo "❌ task failed:"; echo "$Q" | head -c 500; exit 1; }
-  [ "$i" = 60 ] && { echo "❌ timeout"; exit 1; }
+  [ "$STATUS" = "2" ] && { echo "❌ task failed:"; echo "$Q" | head -c 800; exit 1; }
+  [ "$i" = 120 ] && { echo "❌ timeout after 30 min"; echo "$Q" | head -c 500; exit 1; }
 done
 
 # ── 5. Download the audio ───────────────────────────────
 AUDIO_PATH=$(echo "$Q" | python3 -c 'import json,sys
 d=json.load(sys.stdin)
-r=d["data"]["results"][0]
-print(r.get("audio_path") or r.get("audio") or "")' 2>/dev/null || echo "")
-[ -n "$AUDIO_PATH" ] || { echo "❌ no audio path:"; echo "$Q" | head -c 500; exit 1; }
+items=d.get("data") or []
+if not items: sys.exit(0)
+res=items[0].get("result") or ""
+try:
+  parsed=json.loads(res) if isinstance(res,str) else res
+  print(parsed[0].get("file","") if isinstance(parsed,list) and parsed else "")
+except Exception: print("")' 2>/dev/null || echo "")
+[ -n "$AUDIO_PATH" ] || { echo "❌ no audio path in result:"; echo "$Q" | head -c 800; exit 1; }
 curl -sf "http://127.0.0.1:8001/v1/audio?path=$(python3 -c "import urllib.parse,sys; print(urllib.parse.quote(sys.argv[1]))" "$AUDIO_PATH")" \
   -o "$OUT_DIR/$SONG_TITLE.mp3"
 ls -la "$OUT_DIR/$SONG_TITLE.mp3"
