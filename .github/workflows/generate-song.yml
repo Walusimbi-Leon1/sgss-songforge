@@ -1,29 +1,22 @@
-name: Generate Song
+name: Generate Songs (Batch)
 
-# Generates a song from SGSS Bible lyrics using ACE-Step 1.5
-# (open-source AI music model) and publishes it as a GitHub Release.
-#
-# Trigger: manual dispatch (workflow_dispatch). Set:
-#   song:     the Description to match in sgss-bible-songs.txt
-#             e.g. "Psalms 23"  (default)
-#   title:    display title for the release (default = the song)
-#   prompt:   music style/genre description (default = gentle hymn)
+# Generates a BATCH of songs sequentially from SGSS Bible lyrics using
+# ACE-Step 1.5 (open-source AI music model). One server instance is
+# started once; each song is generated with a FEMALE voice (Kokoro
+# reference audio) and published as its OWN GitHub Release immediately,
+# then the next song starts — one by one, in order.
 
 on:
   workflow_dispatch:
     inputs:
-      song:
-        description: "Song description to match (e.g. Psalms 23)"
+      songs:
+        description: "Pipe-separated song list (match Description in sgss-bible-songs.txt)"
         required: false
-        default: "Psalms 23"
-      title:
-        description: "Release title"
-        required: false
-        default: ""
+        default: "Psalms 1|Psalms 2|Psalms 3|Psalms 4|Psalms 5|Psalms 6|Psalms 7|Psalms 8|Psalms 9|Psalms 10|Psalms 11|Psalms 12|Psalms 13|Psalms 14|Psalms 15|Psalms 16|Psalms 17|Psalms 18:1-25|Psalms 19|Psalms 20"
       prompt:
-        description: "Music style prompt"
+        description: "Music style prompt (female voice)"
         required: false
-        default: "a gentle, reverent hymn with soft piano, strings and a warm male choir, slow and peaceful"
+        default: "a gentle, reverent hymn sung by a clear female vocalist with soft piano and warm strings, slow and peaceful"
 
 permissions:
   contents: write
@@ -35,22 +28,17 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     env:
       GH_TOKEN: ${{ secrets.GH_PUSH_TOKEN }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Fetch lyrics (SGSS site)
+      - name: Stage female voice reference (must be in /tmp for API)
         run: |
-          SONG="${{ inputs.song }}"
-          bash scripts/fetch-lyrics.sh "$SONG" /tmp/lyrics.txt
-          echo "SONG_TITLE=${{ inputs.title }}" >> "$GITHUB_ENV"
-          echo "PROMPT=${{ inputs.prompt }}" >> "$GITHUB_ENV"
-          echo "LYRICS_FILE=/tmp/lyrics.txt" >> "$GITHUB_ENV"
-        env:
-          INPUT_SONG: ${{ inputs.song }}
+          cp refs/female-voice.wav /tmp/female-voice.wav
+          ls -la /tmp/female-voice.wav
 
       - name: Install ACE-Step
         run: |
@@ -59,13 +47,9 @@ jobs:
           python3 -m venv "$HOME/ace-venv"
           PIP="$HOME/ace-venv/bin/pip"
           "$PIP" install --quiet --upgrade pip
-          # CPU torch (repo defaults to CUDA — huge + fails on CPU runners)
           "$PIP" install --quiet torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
-          # nano-vllm is vendored in the repo (uv-only on PyPI) — install local copy
           "$PIP" install --quiet -e "$HOME/ACE-Step-1.5/acestep/third_parts/nano-vllm" || echo "⚠️ nano-vllm skipped (not required for CPU DiT-only)"
-          # ace-step itself, no deps (installed explicitly below)
           "$PIP" install --quiet -e "$HOME/ACE-Step-1.5" --no-deps
-          # Core API + generation deps (skip CUDA torch trio + training)
           "$PIP" install --quiet \
             "transformers>=4.51.0,<4.58.0" diffusers "gradio==6.2.0" matplotlib \
             "scipy>=1.10.1" \
@@ -73,37 +57,15 @@ jobs:
             "fastapi>=0.110.0" "uvicorn[standard]>=0.27.0" "numba>=0.63.1" \
             "vector-quantize-pytorch>=1.27.15" "torchao>=0.16.0,<0.17.0" \
             toml modelscope safetensors diskcache typer-slim python-dotenv xxhash huggingface_hub
-          # torchcodec is platform-fussy; it's optional for audio output
           "$PIP" install --quiet torchcodec 2>/dev/null || echo "⚠️ torchcodec skipped (optional)"
           echo "$HOME/ace-venv/bin" >> "$GITHUB_PATH"
 
-      - name: Generate song (ACE-Step, CPU)
+      - name: Generate batch (sequential, one release per song)
         run: |
           export PATH="$HOME/ace-venv/bin:$PATH"
           export ACESTEP_DIR="$HOME/ACE-Step-1.5"
-          export LYRICS_FILE=/tmp/lyrics.txt
-          export SONG_TITLE="${{ env.SONG_TITLE }}"
-          export PROMPT="${{ env.PROMPT }}"
+          export SONG_LIST="${{ inputs.songs }}"
+          export PROMPT="${{ inputs.prompt }}"
+          export REF_AUDIO=/tmp/female-voice.wav
           export OUT_DIR=/tmp/songforge-out
-          bash scripts/generate-song.sh
-
-      - name: Publish release
-        run: |
-          set -euo pipefail
-          ART=$(ls /tmp/songforge-out/*.mp3 2>/dev/null | head -1)
-          echo "artifact: $ART"
-          [ -n "$ART" ] || { echo "❌ no mp3 produced"; exit 1; }
-          # Title: use the requested title, else the song name
-          TITLE="${SONG_TITLE:-$INPUT_SONG}"
-          TAG="song-$(date -u +%Y%m%d-%H%M%S)"
-          NOTES="Generated by ACE-Step 1.5 from SGSS Bible lyrics ($INPUT_SONG)."
-          NOTES="$NOTES"$'\n\n'"Prompt: $PROMPT"
-          gh release create "$TAG" "$ART" \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "🎵 $TITLE" \
-            --notes "$NOTES" || true
-          gh release upload "$TAG" "$ART" --repo "$GITHUB_REPOSITORY" --clobber 2>&1 || true
-          echo "✅ Released: $TAG"
-          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null || true
-        env:
-          INPUT_SONG: ${{ inputs.song }}
+          bash scripts/generate-batch.sh
