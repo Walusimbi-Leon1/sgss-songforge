@@ -65,13 +65,14 @@ jobs:
           echo "$HOME/ace-venv/bin" >> "$GITHUB_PATH"
 
       - name: Generate song (ACE-Step, CPU)
-        run: bash scripts/generate-song.sh
-        env:
-          ACESTEP_DIR: $HOME/ACE-Step-1.5
-          LYRICS_FILE: /tmp/lyrics.txt
-          SONG_TITLE: ${{ env.SONG_TITLE }}
-          PROMPT: ${{ env.PROMPT }}
-          OUT_DIR: /tmp/songforge-out
+        run: |
+          export PATH="$HOME/ace-venv/bin:$PATH"
+          export ACESTEP_DIR="$HOME/ACE-Step-1.5"
+          export LYRICS_FILE=/tmp/lyrics.txt
+          export SONG_TITLE="${{ env.SONG_TITLE }}"
+          export PROMPT="${{ env.PROMPT }}"
+          export OUT_DIR=/tmp/songforge-out
+          bash scripts/generate-song.sh
 
       - name: Publish release
         run: |
