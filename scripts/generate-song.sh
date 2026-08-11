@@ -40,13 +40,9 @@ else
 fi
 export LYRICS
 
-# ── 2. Install deps + start the API server ─────────────
+# ── 2. Start the API server ────────────────────────────
 cd "$ACESTEP_DIR"
-# Pin to CPU torch (the repo defaults to CUDA builds which are huge and
-# fail on CPU-only runners). Use the CPU index.
-pip install --quiet --upgrade pip
-pip install --quiet torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu 2>&1 | tail -2 || true
-pip install --quiet -e . 2>&1 | tail -3 || true
+# (deps are installed by the workflow's Install step)
 
 # Force CPU + DiT-only (no LLM — the 5Hz LM needs a GPU; disable to
 # keep memory low). Turbo model is the fast default.

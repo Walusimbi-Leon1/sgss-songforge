@@ -65,13 +65,16 @@ jobs:
           "$PIP" install --quiet -e "$HOME/ACE-Step-1.5/acestep/third_parts/nano-vllm" || echo "⚠️ nano-vllm skipped (not required for CPU DiT-only)"
           # ace-step itself, no deps (installed explicitly below)
           "$PIP" install --quiet -e "$HOME/ACE-Step-1.5" --no-deps
-          # Core API + generation deps (skip CUDA torch trio + gradio + training)
+          # Core API + generation deps (skip CUDA torch trio + training)
           "$PIP" install --quiet \
-            "transformers>=4.51.0,<4.58.0" diffusers matplotlib "scipy>=1.10.1" \
+            "transformers>=4.51.0,<4.58.0" diffusers "gradio==6.2.0" matplotlib \
+            "scipy>=1.10.1" \
             "soundfile>=0.13.1" "loguru>=0.7.3" "einops>=0.8.1" "accelerate>=1.12.0" \
             "fastapi>=0.110.0" "uvicorn[standard]>=0.27.0" "numba>=0.63.1" \
-            "vector-quantize-pytorch>=1.27.15" torchcodec "torchao>=0.16.0,<0.17.0" \
+            "vector-quantize-pytorch>=1.27.15" "torchao>=0.16.0,<0.17.0" \
             toml modelscope safetensors diskcache typer-slim python-dotenv xxhash huggingface_hub
+          # torchcodec is platform-fussy; it's optional for audio output
+          "$PIP" install --quiet torchcodec 2>/dev/null || echo "⚠️ torchcodec skipped (optional)"
           echo "$HOME/ace-venv/bin" >> "$GITHUB_PATH"
 
       - name: Generate song (ACE-Step, CPU)
