@@ -67,7 +67,7 @@ jobs:
       - name: Generate song (ACE-Step, CPU)
         run: bash scripts/generate-song.sh
         env:
-          ACESTEP_DIR: ${{ runner.home }}/ACE-Step-1.5
+          ACESTEP_DIR: $HOME/ACE-Step-1.5
           LYRICS_FILE: /tmp/lyrics.txt
           SONG_TITLE: ${{ env.SONG_TITLE }}
           PROMPT: ${{ env.PROMPT }}
