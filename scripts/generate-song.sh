@@ -121,7 +121,15 @@ try:
   print(parsed[0].get("file","") if isinstance(parsed,list) and parsed else "")
 except Exception: print("")' 2>/dev/null || echo "")
 [ -n "$AUDIO_PATH" ] || { echo "❌ no audio path in result:"; echo "$Q" | head -c 800; exit 1; }
-curl -sf "http://127.0.0.1:8001/v1/audio?path=$(python3 -c "import urllib.parse,sys; print(urllib.parse.quote(sys.argv[1]))" "$AUDIO_PATH")" \
-  -o "$OUT_DIR/$SONG_TITLE.mp3"
+# The 'file' field is already a relative URL like /v1/audio?path=...
+# — use it directly; only raw paths need quoting (double-encoding → 403/404).
+if [[ "$AUDIO_PATH" == /v1/audio?* ]]; then
+  DL_URL="http://127.0.0.1:8001${AUDIO_PATH}"
+else
+  ENC=$(python3 -c "import urllib.parse,sys; print(urllib.parse.quote(sys.argv[1]))" "$AUDIO_PATH")
+  DL_URL="http://127.0.0.1:8001/v1/audio?path=${ENC}"
+fi
+echo "  downloading: ${DL_URL:0:120}…"
+curl -sf "$DL_URL" -o "$OUT_DIR/$SONG_TITLE.mp3"
 ls -la "$OUT_DIR/$SONG_TITLE.mp3"
 echo "✅ Done: $OUT_DIR/$SONG_TITLE.mp3"
