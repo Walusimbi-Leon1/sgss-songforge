@@ -1,13 +1,16 @@
 name: Song Video Text Overlay
 
-# Renders up to 6 song videos per manual run with centered word-highlighted
-# text overlays:
-#   1. Downloads MP3 directly from Walusimbi-Leon/songs-content release URLs
-#   2. Embeds the song's unique static cover photo + full ID3v2.3 metadata
-#   3. Uploads the updated tagged MP3 to SGSS111/Songs release tag (default: Psalms)
-#   4. Renders 1080p MP4 with centered word-highlighted lyrics overlay
-#   5. Groups ALL videos + SRTs from this run under ONE batch release on this repo
-# Manual trigger ONLY — never runs on a schedule.
+# SINGLE-JOB SEQUENTIAL PIPELINE (manual trigger ONLY — never runs on a schedule):
+#   Installs tools once, then processes each song in the batch ONE BY ONE (up to 6):
+#     1. Downloads MP3 directly from Walusimbi-Leon/songs-content release URLs
+#     2. Embeds the song's unique static cover photo + full ID3v2.3 metadata
+#     3. Uploads updated tagged MP3 to SGSS111/Songs release tag (default: Psalms)
+#     4. Extracts exact lyrics from Songs.docx
+#     5. Isolates vocals with Demucs (optional, default ON) & force-aligns exact
+#        lyrics with stable-ts (zero misheard words, tight singing sync)
+#     6. Renders 1080p MP4 with centered warm-gold live word highlights
+#   After all 6 songs finish, publishes ALL videos + SRTs grouped together
+#   under ONE batch release (e.g. batch-1) on this repository.
 
 on:
   workflow_dispatch:
@@ -25,14 +28,22 @@ on:
         required: false
         default: ""
       whisper_model:
-        description: "faster-whisper model for lyric alignment"
+        description: "stable-ts forced-alignment model (small.en recommended for singing accuracy)"
         required: false
-        default: "base.en"
+        default: "small.en"
         type: choice
         options:
           - base.en
           - small.en
-          - medium
+          - medium.en
+      vocal_isolation:
+        description: "Run Demucs vocal isolation before forced alignment (recommended for songs with music)"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
       font_size:
         description: "Overlay caption font size (matches audiobook overlay default: 104)"
         required: false
@@ -99,23 +110,46 @@ env:
   GROUP_DESC: "SGSS"
 
 jobs:
-  prepare:
-    name: Resolve Batch & Prepare Target Release (max 6 videos)
+  process-batch:
+    name: Tag Songs, Align Lyrics & Render Batch (Sequential Single Job)
     runs-on: ubuntu-latest
-    outputs:
-      matrix: ${{ steps.resolve.outputs.matrix }}
-      count: ${{ steps.resolve.outputs.count }}
-      batch_label: ${{ steps.resolve.outputs.batch_label }}
-      batch_tag: ${{ steps.resolve.outputs.batch_tag }}
+    timeout-minutes: 360
+    env:
+      BATCH_INPUT: ${{ inputs.batch }}
+      SONG_URLS_INPUT: ${{ inputs.song_urls }}
+      FALLBACK_IMAGE: ${{ inputs.fallback_image }}
+      WHISPER_MODEL: ${{ inputs.whisper_model || 'small.en' }}
+      VOCAL_ISOLATION: ${{ inputs.vocal_isolation || 'true' }}
+      FONT_SIZE: ${{ inputs.font_size || '104' }}
+      ALBUM_NAME: ${{ inputs.album || 'Psalms' }}
+      GENRE_NAME: ${{ inputs.genre || 'Psalms' }}
+      YEAR_VAL: ${{ inputs.year || '2026' }}
+      COMPOSER_VAL: ${{ inputs.composer || 'Walusimbi Leon; David (The Servant of The LORD)' }}
+      SONGS_REPO: ${{ inputs.songs_repo || 'SGSS111/Songs' }}
+      SONGS_TAG: ${{ inputs.songs_release_tag || 'Psalms' }}
+      UPLOAD_SONGS: ${{ inputs.upload_songs || 'true' }}
+      REQUIRE_IMAGE: ${{ inputs.require_image || 'true' }}
+      SGSS_TOKEN: ${{ secrets.SGSS111_TOKEN }}
+      REPO_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Build render matrix
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg, Fonts, Demucs, stable-ts, Mutagen & Pillow (once)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          python3 -m pip install --upgrade pip
+          pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet "stable-ts>=2.17.0" "demucs>=4.0.1" "soundfile" "mutagen>=1.47.0" "pillow>=10.0.0"
+
+      - name: Resolve Batch Items (up to 6 videos)
         id: resolve
-        env:
-          BATCH_INPUT: ${{ inputs.batch }}
-          SONG_URLS_INPUT: ${{ inputs.song_urls }}
         run: |
           python3 - <<'PY'
           import json, os, re
@@ -142,6 +176,8 @@ jobs:
                   mp3_name = re.sub(r"[^a-zA-Z0-9._-]+", "_", display_title).strip("_") + ".mp3"
                   items.append({
                       "id": safe_id,
+                      "psalm": track,
+                      "part": None,
                       "title": display_title,
                       "subtitle": f"Version {track}.{idx}",
                       "track": str(track),
@@ -174,6 +210,8 @@ jobs:
                       mp3_name = f"Psalm_{psalm}_V{variation}.mp3"
                   items.append({
                       "id": v["id"],
+                      "psalm": psalm,
+                      "part": part,
                       "title": display_title,
                       "subtitle": subtitle,
                       "track": str(psalm),
@@ -190,268 +228,271 @@ jobs:
           if not items:
               raise SystemExit("No songs resolved to render.")
 
-          matrix_json = json.dumps({"include": items}, separators=(",", ":"))
+          Path("dist").mkdir(exist_ok=True)
+          Path("dist/batch_items.json").write_text(json.dumps(items, indent=2), encoding="utf-8")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
-              out.write(f"matrix={matrix_json}\n")
-              out.write(f"count={len(items)}\n")
               out.write(f"batch_label={batch_label}\n")
               out.write(f"batch_tag={batch_tag}\n")
+              out.write(f"count={len(items)}\n")
 
-          print(f"Resolved {len(items)} video(s) for {batch_label} (tag: {batch_tag}):")
+          print(f"Resolved {len(items)} song(s) for {batch_label} (tag: {batch_tag}):")
           for it in items:
-              print(f"  - {it['id']}: '{it['title']}' / '{it['subtitle']}' -> {it['outputMp3']}")
+              print(f"  - {it['id']}: {it['title']} ({it['subtitle']}) -> {it['outputMp3']}")
           PY
 
-      - name: Ensure Songs Release Exists on Target Account
+      - name: Ensure Songs Release Exists on SGSS111/Songs
         if: ${{ inputs.upload_songs != 'false' }}
         env:
           GH_TOKEN: ${{ secrets.SGSS111_TOKEN }}
-          SONGS_REPO: ${{ inputs.songs_repo || 'SGSS111/Songs' }}
-          SONGS_TAG: ${{ inputs.songs_release_tag || 'Psalms' }}
         run: |
           if [ -z "$GH_TOKEN" ]; then
             echo "::error::Missing SGSS111_TOKEN secret on this repository."
             exit 1
           fi
           if ! gh release view "$SONGS_TAG" --repo "$SONGS_REPO" >/dev/null 2>&1; then
-            echo "Creating release '$SONGS_TAG' on $SONGS_REPO..."
             gh release create "$SONGS_TAG" \
               --repo "$SONGS_REPO" \
               --title "$SONGS_TAG" \
               --notes "Updated SGSS ${SONGS_TAG} songs with custom cover thumbnails and embedded metadata."
-          else
-            echo "Release '$SONGS_TAG' already exists on $SONGS_REPO."
           fi
 
-  render:
-    name: Tag & Render ${{ matrix.title }}
-    needs: prepare
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    strategy:
-      fail-fast: false
-      max-parallel: 6
-      matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
-    env:
-      SONG_ID: ${{ matrix.id }}
-      SONG_TITLE: ${{ matrix.title }}
-      SONG_SUBTITLE: ${{ matrix.subtitle }}
-      SONG_TRACK: ${{ matrix.track }}
-      OUTPUT_MP3: ${{ matrix.outputMp3 }}
-      SONG_URL: ${{ matrix.url }}
-      SONG_IMAGE: ${{ matrix.image }}
-      LYRICS_PATH: ${{ matrix.lyricsPath }}
-      BATCH_ID: ${{ matrix.batch }}
-      FALLBACK_IMAGE: ${{ inputs.fallback_image }}
-      WHISPER_MODEL: ${{ inputs.whisper_model || 'base.en' }}
-      FONT_SIZE: ${{ inputs.font_size || '104' }}
-      ALBUM_NAME: ${{ inputs.album || 'Psalms' }}
-      GENRE_NAME: ${{ inputs.genre || 'Psalms' }}
-      YEAR_VAL: ${{ inputs.year || '2026' }}
-      COMPOSER_VAL: ${{ inputs.composer || 'Walusimbi Leon; David (The Servant of The LORD)' }}
-      SONGS_REPO: ${{ inputs.songs_repo || 'SGSS111/Songs' }}
-      SONGS_TAG: ${{ inputs.songs_release_tag || 'Psalms' }}
-      UPLOAD_SONGS: ${{ inputs.upload_songs || 'true' }}
-      REQUIRE_IMAGE: ${{ inputs.require_image || 'true' }}
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Install FFmpeg, Fonts, Mutagen, Pillow & Whisper Tools
-        run: |
-          python3 -m pip install --upgrade pip
-          pip install --quiet "faster-whisper>=1.0.3" "mutagen>=1.47.0" "pillow>=10.0.0"
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
-
-      - name: Resolve Static Cover Photo
-        id: cover
-        run: |
-          mkdir -p dist
-          COVER=""
-
-          if [ -n "$SONG_IMAGE" ]; then
-            if [[ "$SONG_IMAGE" =~ ^https?:// ]]; then
-              curl -fSL "$SONG_IMAGE" -o dist/cover.img
-              COVER="dist/cover.img"
-            elif [ -f "$SONG_IMAGE" ]; then
-              COVER="$SONG_IMAGE"
-            fi
-          fi
-
-          if [ -z "$COVER" ]; then
-            for ext in jpg jpeg png webp; do
-              CANDIDATE="images/psalms/${SONG_ID}.${ext}"
-              if [ -f "$CANDIDATE" ]; then
-                COVER="$CANDIDATE"
-                break
-              fi
-            done
-          fi
-
-          if [ -z "$COVER" ] && [ -n "$FALLBACK_IMAGE" ]; then
-            if [[ "$FALLBACK_IMAGE" =~ ^https?:// ]]; then
-              curl -fSL "$FALLBACK_IMAGE" -o dist/cover.img
-              COVER="dist/cover.img"
-            elif [ -f "$FALLBACK_IMAGE" ]; then
-              COVER="$FALLBACK_IMAGE"
-            fi
-          fi
-
-          if [ -z "$COVER" ]; then
-            if [ "$REQUIRE_IMAGE" = "true" ]; then
-              echo "::error::No static photo found for ${SONG_ID}. Add images/psalms/${SONG_ID}.jpg (or set image in the batch JSON, provide fallback_image, or set require_image=false)."
-              exit 1
-            fi
-            echo "No static photo provided; generating 1920x1080 dark canvas backdrop..."
-            ffmpeg -y -f lavfi -i "color=c=0x0b1018:s=1920x1080:d=1" -frames:v 1 dist/cover.png -loglevel warning
-            COVER="dist/cover.png"
-          fi
-
-          echo "cover_path=$COVER" >> "$GITHUB_OUTPUT"
-          echo "Using cover image: $COVER"
-
-      - name: Download Song MP3 Directly from Release URL
-        run: |
-          curl -fSL --retry 3 --retry-delay 2 "$SONG_URL" -o "dist/${OUTPUT_MP3}"
-          ls -lh "dist/${OUTPUT_MP3}"
-
-      - name: Embed New Static Thumbnail & Full Metadata into MP3
-        run: |
-          python3 scripts/tag_song_metadata.py \
-            --mp3 "dist/${OUTPUT_MP3}" \
-            --cover "${{ steps.cover.outputs.cover_path }}" \
-            --title "$SONG_TITLE" \
-            --subtitle "$SONG_SUBTITLE" \
-            --comment "$COMMENT_TEXT" \
-            --artist "$ARTIST" \
-            --album-artist "$ALBUM_ARTIST" \
-            --album "$ALBUM_NAME" \
-            --year "$YEAR_VAL" \
-            --track "$SONG_TRACK" \
-            --genre "$GENRE_NAME" \
-            --publisher "$PUBLISHER" \
-            --encoded-by "$ENCODED_BY" \
-            --author-url "$AUTHOR_URL" \
-            --email "$CONTACT_EMAIL" \
-            --copyright "$COPYRIGHT_TEXT" \
-            --composer "$COMPOSER_VAL" \
-            --conductor "$CONDUCTOR" \
-            --group-description "$GROUP_DESC"
-
-      - name: Upload Updated Tagged MP3 to SGSS111/Songs Release
-        if: ${{ env.UPLOAD_SONGS == 'true' }}
+      - name: Process All Songs Sequentially (One by One)
         env:
           GH_TOKEN: ${{ secrets.SGSS111_TOKEN }}
         run: |
-          for attempt in 1 2 3 4 5; do
-            if gh release upload "$SONGS_TAG" "dist/${OUTPUT_MP3}" --repo "$SONGS_REPO" --clobber; then
-              echo "Uploaded ${OUTPUT_MP3} -> https://github.com/${SONGS_REPO}/releases/tag/${SONGS_TAG}"
-              exit 0
-            fi
-            echo "Upload attempt ${attempt} failed; retrying in $((attempt * 3))s..."
-            sleep $((attempt * 3))
-          done
-          echo "::error::Failed to upload ${OUTPUT_MP3} to ${SONGS_REPO} release ${SONGS_TAG}"
-          exit 1
+          mkdir -p release-assets
+          python3 - <<'PY'
+          import json, os, shutil, subprocess, sys, time
+          from pathlib import Path
 
-      - name: Prepare Whisper Audio WAV
-        run: |
-          ffmpeg -y -i "dist/${OUTPUT_MP3}" -vn -ac 1 -ar 16000 -c:a pcm_s16le dist/audio16k.wav -loglevel warning
+          items = json.loads(Path("dist/batch_items.json").read_text(encoding="utf-8"))
+          fallback_img = (os.environ.get("FALLBACK_IMAGE") or "").strip()
+          require_img = os.environ.get("REQUIRE_IMAGE", "true") == "true"
+          whisper_model = os.environ.get("WHISPER_MODEL", "small.en")
+          vocal_isolation = os.environ.get("VOCAL_ISOLATION", "true") == "true"
+          font_size = os.environ.get("FONT_SIZE", "104")
+          upload_songs = os.environ.get("UPLOAD_SONGS", "true") == "true"
+          songs_repo = os.environ.get("SONGS_REPO", "SGSS111/Songs")
+          songs_tag = os.environ.get("SONGS_TAG", "Psalms")
 
-      - name: Generate Synchronized Word-Level Lyric Overlays
-        run: |
-          EXTRA_ARGS=()
-          if [ -n "$LYRICS_PATH" ] && [ -f "$LYRICS_PATH" ]; then
-            EXTRA_ARGS=(--lyrics "$LYRICS_PATH")
-          fi
-          python3 scripts/generate_song_subtitles.py \
-            --audio dist/audio16k.wav \
-            --output dist/captions.ass \
-            --srt-output dist/captions.srt \
-            --model "$WHISPER_MODEL" \
-            --font-size "$FONT_SIZE" \
-            --alignment "$ALIGNMENT" \
-            "${EXTRA_ARGS[@]}"
-          rm -f dist/audio16k.wav
+          def run(cmd, **kwargs):
+              print("+", " ".join(str(c) for c in cmd), flush=True)
+              subprocess.run(cmd, check=True, **kwargs)
 
-      - name: Render 1080p Video with Cover Photo & Text Overlay
-        id: render
-        run: |
-          OUTPUT_NAME="${SONG_ID}_Text.mp4"
-          SRT_NAME="${SONG_ID}.srt"
-          cp dist/captions.srt "dist/${SRT_NAME}"
-          AUDIO_DUR=$(ffprobe -v error -select_streams a:0 -show_entries stream=duration -of default=noprint_wrappers=1:nokey=1 "dist/${OUTPUT_MP3}" || true)
-          if [ -z "$AUDIO_DUR" ] || [ "$AUDIO_DUR" = "N/A" ]; then
-            AUDIO_DUR=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "dist/${OUTPUT_MP3}")
-          fi
-          ffmpeg -y \
-            -loop 1 -framerate "$FPS" -i "${{ steps.cover.outputs.cover_path }}" \
-            -i "dist/${OUTPUT_MP3}" \
-            -map 0:v:0 -map 1:a:0 \
-            -t "$AUDIO_DUR" \
-            -vf "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=black,ass=dist/captions.ass,format=yuv420p" \
-            -c:v libx264 -tune stillimage -preset "$PRESET" -crf "$CRF" -r "$FPS" \
-            -c:a aac -b:a "$AUDIO_BITRATE" -ar 44100 \
-            -shortest -movflags +faststart \
-            "dist/${OUTPUT_NAME}" \
-            -loglevel warning
-          rm -f "dist/${OUTPUT_MP3}"
-          DUR=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "dist/${OUTPUT_NAME}" | awk '{printf "%.2f",$1/60}')
-          SIZE_MB=$(du -m "dist/${OUTPUT_NAME}" | awk '{print $1}')
-          echo "duration_min=$DUR" >> "$GITHUB_OUTPUT"
-          echo "file_name=${OUTPUT_NAME}" >> "$GITHUB_OUTPUT"
-          echo "srt_name=${SRT_NAME}" >> "$GITHUB_OUTPUT"
-          echo "size_mb=${SIZE_MB}" >> "$GITHUB_OUTPUT"
-          echo "Rendered ${OUTPUT_NAME} (${DUR} min, ~${SIZE_MB} MB)"
+          for idx, it in enumerate(items, start=1):
+              song_id = it["id"]
+              title = it["title"]
+              subtitle = it["subtitle"]
+              track = str(it["track"])
+              psalm = it.get("psalm")
+              part = it.get("part")
+              mp3_name = it["outputMp3"]
+              url = it["url"]
+              image_field = (it.get("image") or "").strip()
+              lyrics_field = (it.get("lyricsPath") or "").strip()
 
-      - name: Upload Rendered Video & SRT Artifact for Batch Release
+              print(f"\n============================================================", flush=True)
+              print(f"[{idx}/{len(items)}] Processing: {title} ({song_id})", flush=True)
+              print(f"============================================================", flush=True)
+
+              work = Path(f"dist/work_{song_id}")
+              if work.exists():
+                  shutil.rmtree(work)
+              work.mkdir(parents=True)
+
+              # 1. Resolve static cover photo
+              cover = ""
+              if image_field:
+                  if image_field.startswith(("http://", "https://")):
+                      cover_dl = work / "cover.img"
+                      run(["curl", "-fSL", image_field, "-o", str(cover_dl)])
+                      cover = str(cover_dl)
+                  elif Path(image_field).is_file():
+                      cover = image_field
+
+              if not cover:
+                  for ext in ("jpg", "jpeg", "png", "webp"):
+                      cand = Path(f"images/psalms/{song_id}.{ext}")
+                      if cand.is_file():
+                          cover = str(cand)
+                          break
+
+              if not cover and fallback_img:
+                  if fallback_img.startswith(("http://", "https://")):
+                      cover_dl = work / "cover.img"
+                      run(["curl", "-fSL", fallback_img, "-o", str(cover_dl)])
+                      cover = str(cover_dl)
+                  elif Path(fallback_img).is_file():
+                      cover = fallback_img
+
+              if not cover:
+                  if require_img:
+                      raise SystemExit(
+                          f"No static photo found for {song_id}. Add images/psalms/{song_id}.jpg "
+                          f"(or pass fallback_image or set require_image=false)."
+                      )
+                  cover_png = work / "cover.png"
+                  run([
+                      "ffmpeg", "-y", "-f", "lavfi",
+                      "-i", "color=c=0x0b1018:s=1920x1080:d=1",
+                      "-frames:v", "1", str(cover_png), "-loglevel", "warning"
+                  ])
+                  cover = str(cover_png)
+
+              # 2. Download MP3 directly from release URL
+              mp3_path = work / mp3_name
+              run(["curl", "-fSL", "--retry", "3", "--retry-delay", "2", url, "-o", str(mp3_path)])
+
+              # 3. Tag cover thumbnail + full ID3v2.3 metadata
+              run([
+                  sys.executable, "scripts/tag_song_metadata.py",
+                  "--mp3", str(mp3_path),
+                  "--cover", cover,
+                  "--title", title,
+                  "--subtitle", subtitle,
+                  "--comment", os.environ["COMMENT_TEXT"],
+                  "--artist", os.environ["ARTIST"],
+                  "--album-artist", os.environ["ALBUM_ARTIST"],
+                  "--album", os.environ["ALBUM_NAME"],
+                  "--year", os.environ["YEAR_VAL"],
+                  "--track", track,
+                  "--genre", os.environ["GENRE_NAME"],
+                  "--publisher", os.environ["PUBLISHER"],
+                  "--encoded-by", os.environ["ENCODED_BY"],
+                  "--author-url", os.environ["AUTHOR_URL"],
+                  "--email", os.environ["CONTACT_EMAIL"],
+                  "--copyright", os.environ["COPYRIGHT_TEXT"],
+                  "--composer", os.environ["COMPOSER_VAL"],
+                  "--conductor", os.environ["CONDUCTOR"],
+                  "--group-description", os.environ["GROUP_DESC"],
+              ])
+
+              # 4. Upload updated tagged MP3 to SGSS111/Songs Psalms release
+              if upload_songs:
+                  for attempt in range(1, 5):
+                      r = subprocess.run(
+                          ["gh", "release", "upload", songs_tag, str(mp3_path), "--repo", songs_repo, "--clobber"]
+                      )
+                      if r.returncode == 0:
+                          print(f"Uploaded {mp3_name} -> {songs_repo} ({songs_tag})", flush=True)
+                          break
+                      if attempt == 4:
+                          raise SystemExit(f"Failed to upload {mp3_name} to {songs_repo} ({songs_tag})")
+                      time.sleep(attempt * 3)
+
+              # 5. Resolve exact lyrics (per-song lyricsPath, else auto-extract from Songs.docx)
+              lyrics_file = ""
+              if lyrics_field and Path(lyrics_field).is_file():
+                  lyrics_file = lyrics_field
+              elif Path("Songs.docx").is_file() and psalm is not None:
+                  out_lyrics = work / "lyrics.txt"
+                  cmd = [
+                      sys.executable, "scripts/extract_lyrics_from_docx.py",
+                      "--docx", "Songs.docx",
+                      "--psalm", str(psalm),
+                      "--output", str(out_lyrics),
+                  ]
+                  if part is not None:
+                      cmd += ["--part", str(part)]
+                  lr = subprocess.run(cmd)
+                  if lr.returncode == 0 and out_lyrics.is_file():
+                      lyrics_file = str(out_lyrics)
+                  else:
+                      print(f"WARNING: Could not extract Psalm {psalm} from Songs.docx; falling back to transcription.", flush=True)
+
+              # 6. Align exact lyrics using Demucs vocal isolation + stable-ts
+              ass_path = work / "captions.ass"
+              srt_out = Path("release-assets") / f"{song_id}.srt"
+              sub_cmd = [
+                  sys.executable, "scripts/generate_song_subtitles.py",
+                  "--audio", str(mp3_path),
+                  "--output", str(ass_path),
+                  "--srt-output", str(srt_out),
+                  "--model", whisper_model,
+                  "--font-size", font_size,
+                  "--alignment", os.environ["ALIGNMENT"],
+              ]
+              if vocal_isolation:
+                  sub_cmd.append("--isolate-vocals")
+              if lyrics_file:
+                  sub_cmd += ["--lyrics", lyrics_file]
+              run(sub_cmd)
+
+              # 7. Render 1080p MP4 with cover photo + burned-in gold-highlighted captions
+              probe = subprocess.run(
+                  [
+                      "ffprobe", "-v", "error", "-select_streams", "a:0",
+                      "-show_entries", "stream=duration",
+                      "-of", "default=noprint_wrappers=1:nokey=1", str(mp3_path),
+                  ],
+                  capture_output=True, text=True
+              )
+              dur = probe.stdout.strip()
+              if not dur or dur == "N/A":
+                  dur = subprocess.check_output(
+                      [
+                          "ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "default=noprint_wrappers=1:nokey=1", str(mp3_path),
+                      ],
+                      text=True
+                  ).strip()
+
+              mp4_out = Path("release-assets") / f"{song_id}_Text.mp4"
+              vf = (
+                  "scale=1920:1080:force_original_aspect_ratio=decrease,"
+                  "pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=black,"
+                  f"ass='{str(ass_path).replace(chr(92), chr(47))}',format=yuv420p"
+              )
+              run([
+                  "ffmpeg", "-y",
+                  "-loop", "1", "-framerate", os.environ["FPS"], "-i", cover,
+                  "-i", str(mp3_path),
+                  "-map", "0:v:0", "-map", "1:a:0",
+                  "-t", dur,
+                  "-vf", vf,
+                  "-c:v", "libx264", "-tune", "stillimage",
+                  "-preset", os.environ["PRESET"], "-crf", os.environ["CRF"],
+                  "-r", os.environ["FPS"],
+                  "-c:a", "aac", "-b:a", os.environ["AUDIO_BITRATE"], "-ar", "44100",
+                  "-shortest", "-movflags", "+faststart",
+                  str(mp4_out), "-loglevel", "warning"
+              ])
+
+              size_mb = mp4_out.stat().st_size / (1024 * 1024)
+              print(f"[{idx}/{len(items)}] Finished {mp4_out.name} ({size_mb:.1f} MB)", flush=True)
+
+              # Clean up per-song scratch directory to keep disk space lean
+              shutil.rmtree(work, ignore_errors=True)
+          PY
+
+      - name: Upload All Rendered Videos & SRTs as Workflow Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: batch-video-${{ matrix.id }}
-          path: |
-            dist/${{ steps.render.outputs.file_name }}
-            dist/${{ steps.render.outputs.srt_name }}
+          name: batch-videos-${{ steps.resolve.outputs.batch_tag }}
+          path: release-assets/*
           retention-days: 7
 
-  publish-batch-release:
-    name: Publish Batch Videos Release on sgss-songforge
-    needs: [prepare, render]
-    if: ${{ !cancelled() && needs.render.result != 'cancelled' }}
-    runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      BATCH_TAG: ${{ needs.prepare.outputs.batch_tag }}
-      BATCH_LABEL: ${{ needs.prepare.outputs.batch_label }}
-      ALBUM_NAME: ${{ inputs.album || 'Psalms' }}
-      SONGS_REPO: ${{ inputs.songs_repo || 'SGSS111/Songs' }}
-      SONGS_TAG: ${{ inputs.songs_release_tag || 'Psalms' }}
-      FONT_SIZE: ${{ inputs.font_size || '104' }}
-    steps:
-      - name: Download All Rendered Videos & SRTs from This Batch
-        uses: actions/download-artifact@v4
-        with:
-          pattern: batch-video-*
-          path: release-assets
-          merge-multiple: true
-
-      - name: Create or Update Grouped Batch Release
+      - name: Publish Grouped Batch Release on sgss-songforge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BATCH_TAG: ${{ steps.resolve.outputs.batch_tag }}
+          BATCH_LABEL: ${{ steps.resolve.outputs.batch_label }}
         run: |
           shopt -s nullglob
           FILES=(release-assets/*)
           if [ ${#FILES[@]} -eq 0 ]; then
-            echo "::error::No video artifacts were produced for ${BATCH_TAG}."
+            echo "::error::No video assets produced."
             exit 1
           fi
           DATE_TAG=$(date +'%Y.%m.%d')
+          ALIGN_MODE="stable-ts (${WHISPER_MODEL})"
+          if [ "$VOCAL_ISOLATION" = "true" ]; then
+            ALIGN_MODE="Demucs + stable-ts (${WHISPER_MODEL})"
+          fi
           {
-            echo "YouTube-ready song videos with synchronized centered live-word text overlays (**${ALBUM_NAME} — ${BATCH_LABEL}**) rendered on ${DATE_TAG}."
+            echo "YouTube-ready song videos with synchronized exact-lyric text overlays (**${ALBUM_NAME} — ${BATCH_LABEL}**) rendered on ${DATE_TAG} in a single sequential job."
             echo ""
+            echo "- **Alignment Engine:** ${ALIGN_MODE} forced against exact lyrics from \`Songs.docx\`"
             echo "- **Updated Tagged MP3s:** https://github.com/${SONGS_REPO}/releases/tag/${SONGS_TAG}"
             echo "- **Caption Style:** Centered ${FONT_SIZE}pt live phrase display with warm-gold active word highlight (\`.ass\` burned in + \`.srt\` attached)"
             echo "- **Included Files:**"
