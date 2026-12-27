@@ -4,7 +4,7 @@
   "totalVideos": 383,
   "batchSize": 6,
   "totalBatches": 64,
-  "updatedAt": "2026-12-27T12:09:35.313Z",
+  "updatedAt": "2026-12-27T13:04:43.221Z",
   "videos": [
     {
       "id": "psalm-001-v1",
@@ -16,9 +16,11 @@
       "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm1.mp3",
       "sizeBytes": 3166752,
       "batch": 1,
-      "image": "",
+      "image": "images/psalms/psalm-001-v1.jpg",
       "lyricsPath": "",
-      "status": "pending"
+      "status": "pending",
+      "displayTitle": "Psalm 1 V1",
+      "subtitle": "Version 1.1"
     },
     {
       "id": "psalm-001-v2",
@@ -30,9 +32,11 @@
       "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.1.1.mp3",
       "sizeBytes": 2294301,
       "batch": 1,
-      "image": "",
+      "image": "images/psalms/psalm-001-v2.jpg",
       "lyricsPath": "",
-      "status": "pending"
+      "status": "pending",
+      "displayTitle": "Psalm 1 V2",
+      "subtitle": "Version 1.2"
     },
     {
       "id": "psalm-002-v1",
@@ -44,9 +48,11 @@
       "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.2.mp3",
       "sizeBytes": 6017405,
       "batch": 1,
-      "image": "",
+      "image": "images/psalms/psalm-002-v1.jpg",
       "lyricsPath": "",
-      "status": "pending"
+      "status": "pending",
+      "displayTitle": "Psalm 2 V1",
+      "subtitle": "Version 2.1"
     },
     {
       "id": "psalm-002-v2",
@@ -58,9 +64,11 @@
       "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.2.1.mp3",
       "sizeBytes": 8452228,
       "batch": 1,
-      "image": "",
+      "image": "images/psalms/psalm-002-v2.jpg",
       "lyricsPath": "",
-      "status": "pending"
+      "status": "pending",
+      "displayTitle": "Psalm 2 V2",
+      "subtitle": "Version 2.2"
     },
     {
       "id": "psalm-003-v1",
@@ -72,9 +80,11 @@
       "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.3.mp3",
       "sizeBytes": 4287765,
       "batch": 1,
-      "image": "",
+      "image": "images/psalms/psalm-003-v1.jpg",
       "lyricsPath": "",
-      "status": "pending"
+      "status": "pending",
+      "displayTitle": "Psalm 3 V1",
+      "subtitle": "Version 3.1"
     },
     {
       "id": "psalm-003-v2",
@@ -86,9 +96,11 @@
       "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.3.1.mp3",
       "sizeBytes": 3744220,
       "batch": 1,
-      "image": "",
+      "image": "images/psalms/psalm-003-v2.jpg",
       "lyricsPath": "",
-      "status": "pending"
+      "status": "pending",
+      "displayTitle": "Psalm 3 V2",
+      "subtitle": "Version 3.2"
     },
     {
       "id": "psalm-004-v1",
