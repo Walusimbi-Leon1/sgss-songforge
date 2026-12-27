@@ -222,6 +222,7 @@ jobs:
                       "id": v["id"],
                       "psalm": psalm,
                       "part": part,
+                      "variation": variation,
                       "title": display_title,
                       "subtitle": subtitle,
                       "track": str(psalm),
@@ -479,7 +480,18 @@ jobs:
               shutil.rmtree(work, ignore_errors=True)
           PY
 
-      - name: Upload All Rendered Videos & SRTs as Workflow Artifact
+      - name: Generate YouTube metadata.txt for Batch
+        env:
+          BATCH_LABEL: ${{ steps.resolve.outputs.batch_label }}
+        run: |
+          python3 scripts/generate_youtube_metadata.py \
+            --items-json dist/batch_items.json \
+            --docx Songs.docx \
+            --batch-label "$BATCH_LABEL" \
+            --album "$ALBUM_NAME" \
+            --output "release-assets/YouTube metadata.txt"
+
+      - name: Upload All Rendered Videos, SRTs & YouTube Metadata as Workflow Artifact
         uses: actions/upload-artifact@v4
         with:
           name: batch-videos-${{ steps.resolve.outputs.batch_tag }}
