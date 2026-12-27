@@ -8,7 +8,7 @@ name: Song Video Text Overlay
 #     4. Extracts exact lyrics from Songs.docx
 #     5. Isolates vocals with Demucs (optional, default ON) & force-aligns exact
 #        lyrics with stable-ts (zero misheard words, tight singing sync)
-#     6. Renders 1080p MP4 with centered warm-gold live word highlights
+#     6. Renders 1080p MP4 with multi-line lyric card (~20-30 words) & warm-gold live word highlight
 #   After all 6 songs finish, publishes ALL videos + SRTs grouped together
 #   under ONE batch release (e.g. batch-1) on this repository.
 
@@ -45,9 +45,17 @@ on:
           - "true"
           - "false"
       font_size:
-        description: "Overlay caption font size (matches audiobook overlay default: 104)"
+        description: "Overlay caption font size (default: 58 for comfortable 20-30 word multi-line lyric card)"
         required: false
-        default: "104"
+        default: "58"
+      max_words:
+        description: "Target max words shown on screen at once (20-32 recommended for easy follow-along)"
+        required: false
+        default: "30"
+      pause_clear:
+        description: "Seconds of silence before clearing/changing the lyric screen"
+        required: false
+        default: "4.5"
       album:
         description: "MP3 Album tag (e.g. Psalms, Worship, English, Love, Christmas, Thirteen Files, 1st Samuel)"
         required: false
@@ -120,7 +128,9 @@ jobs:
       FALLBACK_IMAGE: ${{ inputs.fallback_image }}
       WHISPER_MODEL: ${{ inputs.whisper_model || 'small.en' }}
       VOCAL_ISOLATION: ${{ inputs.vocal_isolation || 'true' }}
-      FONT_SIZE: ${{ inputs.font_size || '104' }}
+      FONT_SIZE: ${{ inputs.font_size || '58' }}
+      MAX_WORDS: ${{ inputs.max_words || '30' }}
+      PAUSE_CLEAR: ${{ inputs.pause_clear || '4.5' }}
       ALBUM_NAME: ${{ inputs.album || 'Psalms' }}
       GENRE_NAME: ${{ inputs.genre || 'Psalms' }}
       YEAR_VAL: ${{ inputs.year || '2026' }}
@@ -270,7 +280,9 @@ jobs:
           require_img = os.environ.get("REQUIRE_IMAGE", "true") == "true"
           whisper_model = os.environ.get("WHISPER_MODEL", "small.en")
           vocal_isolation = os.environ.get("VOCAL_ISOLATION", "true") == "true"
-          font_size = os.environ.get("FONT_SIZE", "104")
+          font_size = os.environ.get("FONT_SIZE", "58")
+          max_words = os.environ.get("MAX_WORDS", "30")
+          pause_clear = os.environ.get("PAUSE_CLEAR", "4.5")
           upload_songs = os.environ.get("UPLOAD_SONGS", "true") == "true"
           songs_repo = os.environ.get("SONGS_REPO", "SGSS111/Songs")
           songs_tag = os.environ.get("SONGS_TAG", "Psalms")
@@ -410,6 +422,8 @@ jobs:
                   "--srt-output", str(srt_out),
                   "--model", whisper_model,
                   "--font-size", font_size,
+                  "--max-words", max_words,
+                  "--pause-clear", pause_clear,
                   "--alignment", os.environ["ALIGNMENT"],
               ]
               if vocal_isolation:
@@ -494,7 +508,7 @@ jobs:
             echo ""
             echo "- **Alignment Engine:** ${ALIGN_MODE} forced against exact lyrics from \`Songs.docx\`"
             echo "- **Updated Tagged MP3s:** https://github.com/${SONGS_REPO}/releases/tag/${SONGS_TAG}"
-            echo "- **Caption Style:** Centered ${FONT_SIZE}pt live phrase display with warm-gold active word highlight (\`.ass\` burned in + \`.srt\` attached)"
+            echo "- **Caption Style:** Multi-line read-along lyric card (~${MAX_WORDS} words max, ${FONT_SIZE}pt, obsidian rounded backdrop) with warm-gold active word highlight (\`.ass\` burned in + \`.srt\` attached)"
             echo "- **Included Files:**"
             for f in "${FILES[@]}"; do
               base=$(basename "$f")
