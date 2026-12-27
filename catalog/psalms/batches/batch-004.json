@@ -1,0 +1,90 @@
+{
+  "batch": 4,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-008-v3",
+      "psalm": 8,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 8 (Variation 3)",
+      "filename": "Psalm.8.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.2.mp3",
+      "sizeBytes": 3308080,
+      "batch": 4,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-008-v4",
+      "psalm": 8,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 8 (Variation 4)",
+      "filename": "Psalm.8.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.3.mp3",
+      "sizeBytes": 4520683,
+      "batch": 4,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-009-v1",
+      "psalm": 9,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 9 (Variation 1)",
+      "filename": "Psalm.9.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.mp3",
+      "sizeBytes": 4034845,
+      "batch": 4,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-009-v2",
+      "psalm": 9,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 9 (Variation 2)",
+      "filename": "Psalm.9.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.1.mp3",
+      "sizeBytes": 7609776,
+      "batch": 4,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-009-v3",
+      "psalm": 9,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 9 (Variation 3)",
+      "filename": "Psalm.9.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.2.mp3",
+      "sizeBytes": 5741399,
+      "batch": 4,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-009-v4",
+      "psalm": 9,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 9 (Variation 4)",
+      "filename": "Psalm.9.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.3.mp3",
+      "sizeBytes": 6526967,
+      "batch": 4,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "batch": 9,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-018-v1",
+      "psalm": 18,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 18 (Variation 1)",
+      "filename": "Psalm.18.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.mp3",
+      "sizeBytes": 11361760,
+      "batch": 9,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-018-p1-v1",
+      "psalm": 18,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 18 Part 1 (Variation 1)",
+      "filename": "Psalm.18.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.1.mp3",
+      "sizeBytes": 10905924,
+      "batch": 9,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-018-p2-v1",
+      "psalm": 18,
+      "part": 2,
+      "variation": 1,
+      "title": "Psalm 18 Part 2 (Variation 1)",
+      "filename": "Psalm.18.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.2.mp3",
+      "sizeBytes": 9301488,
+      "batch": 9,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-018-p2-v2",
+      "psalm": 18,
+      "part": 2,
+      "variation": 2,
+      "title": "Psalm 18 Part 2 (Variation 2)",
+      "filename": "Psalm.18.2.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.2.1.mp3",
+      "sizeBytes": 10347840,
+      "batch": 9,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-019-v1",
+      "psalm": 19,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 19 (Variation 1)",
+      "filename": "Psalm.19.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.19.mp3",
+      "sizeBytes": 7640807,
+      "batch": 9,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-019-v2",
+      "psalm": 19,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 19 (Variation 2)",
+      "filename": "Psalm.19.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.19.1.mp3",
+      "sizeBytes": 7588457,
+      "batch": 9,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

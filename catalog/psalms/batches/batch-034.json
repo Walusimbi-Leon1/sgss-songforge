@@ -1,0 +1,90 @@
+{
+  "batch": 34,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-077-v2",
+      "psalm": 77,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 77 (Variation 2)",
+      "filename": "Psalm.77.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.77.1.mp3",
+      "sizeBytes": 6636265,
+      "batch": 34,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-078-v1",
+      "psalm": 78,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 78 (Variation 1)",
+      "filename": "Psalm.78.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.mp3",
+      "sizeBytes": 7232167,
+      "batch": 34,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-078-p1-v1",
+      "psalm": 78,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 78 Part 1 (Variation 1)",
+      "filename": "Psalm.78.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.mp3",
+      "sizeBytes": 7745342,
+      "batch": 34,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-078-p1-v2",
+      "psalm": 78,
+      "part": 1,
+      "variation": 2,
+      "title": "Psalm 78 Part 1 (Variation 2)",
+      "filename": "Psalm.78.1.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.1.mp3",
+      "sizeBytes": 6193713,
+      "batch": 34,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-078-p1-v3",
+      "psalm": 78,
+      "part": 1,
+      "variation": 3,
+      "title": "Psalm 78 Part 1 (Variation 3)",
+      "filename": "Psalm.78.1.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.2.mp3",
+      "sizeBytes": 6737950,
+      "batch": 34,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-078-p1-v4",
+      "psalm": 78,
+      "part": 1,
+      "variation": 4,
+      "title": "Psalm 78 Part 1 (Variation 4)",
+      "filename": "Psalm.78.1.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.3.mp3",
+      "sizeBytes": 9323774,
+      "batch": 34,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

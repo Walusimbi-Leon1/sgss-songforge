@@ -1,0 +1,90 @@
+{
+  "batch": 31,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-068-v2",
+      "psalm": 68,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 68 (Variation 2)",
+      "filename": "Psalm.68.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.68.1.mp3",
+      "sizeBytes": 8735610,
+      "batch": 31,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-069-v1",
+      "psalm": 69,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 69 (Variation 1)",
+      "filename": "Psalm.69.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.69.mp3",
+      "sizeBytes": 11152286,
+      "batch": 31,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-069-v2",
+      "psalm": 69,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 69 (Variation 2)",
+      "filename": "Psalm.69.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.69.1.mp3",
+      "sizeBytes": 11024443,
+      "batch": 31,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-070-v1",
+      "psalm": 70,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 70 (Variation 1)",
+      "filename": "Psalm.70.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.70.mp3",
+      "sizeBytes": 3806821,
+      "batch": 31,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-070-v2",
+      "psalm": 70,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 70 (Variation 2)",
+      "filename": "Psalm.70.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.70.1.mp3",
+      "sizeBytes": 3875929,
+      "batch": 31,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-071-v1",
+      "psalm": 71,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 71 (Variation 1)",
+      "filename": "Psalm.71.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.71.mp3",
+      "sizeBytes": 8085199,
+      "batch": 31,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

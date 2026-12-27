@@ -1,0 +1,90 @@
+{
+  "batch": 27,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-056-v2",
+      "psalm": 56,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 56 (Variation 2)",
+      "filename": "Psalm.56.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.56.1.mp3",
+      "sizeBytes": 6933972,
+      "batch": 27,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-057-v1",
+      "psalm": 57,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 57 (Variation 1)",
+      "filename": "Psalm.57.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.57.mp3",
+      "sizeBytes": 5563832,
+      "batch": 27,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-057-v2",
+      "psalm": 57,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 57 (Variation 2)",
+      "filename": "Psalm.57.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.57.1.mp3",
+      "sizeBytes": 7308572,
+      "batch": 27,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-058-v1",
+      "psalm": 58,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 58 (Variation 1)",
+      "filename": "Psalm.58.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.58.mp3",
+      "sizeBytes": 6168756,
+      "batch": 27,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-058-v2",
+      "psalm": 58,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 58 (Variation 2)",
+      "filename": "Psalm.58.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.58.1.mp3",
+      "sizeBytes": 4344935,
+      "batch": 27,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-059-v1",
+      "psalm": 59,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 59 (Variation 1)",
+      "filename": "Psalm.59.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.59.mp3",
+      "sizeBytes": 5580274,
+      "batch": 27,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

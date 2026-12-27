@@ -1,0 +1,90 @@
+{
+  "batch": 3,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-006-v3",
+      "psalm": 6,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 6 (Variation 3)",
+      "filename": "Psalm.6.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.2.mp3",
+      "sizeBytes": 4578895,
+      "batch": 3,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-006-v4",
+      "psalm": 6,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 6 (Variation 4)",
+      "filename": "Psalm.6.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.3.mp3",
+      "sizeBytes": 4955290,
+      "batch": 3,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-007-v1",
+      "psalm": 7,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 7 (Variation 1)",
+      "filename": "Psalm.7.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.7.mp3",
+      "sizeBytes": 6054441,
+      "batch": 3,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-007-v2",
+      "psalm": 7,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 7 (Variation 2)",
+      "filename": "Psalm.7.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.7.1.mp3",
+      "sizeBytes": 7110719,
+      "batch": 3,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-008-v1",
+      "psalm": 8,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 8 (Variation 1)",
+      "filename": "Psalm.8.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.mp3",
+      "sizeBytes": 3736414,
+      "batch": 3,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-008-v2",
+      "psalm": 8,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 8 (Variation 2)",
+      "filename": "Psalm.8.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.1.mp3",
+      "sizeBytes": 5742539,
+      "batch": 3,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

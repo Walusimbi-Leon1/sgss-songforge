@@ -1,0 +1,90 @@
+{
+  "batch": 38,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-085-v2",
+      "psalm": 85,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 85 (Variation 2)",
+      "filename": "Psalm.85.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.85.1.mp3",
+      "sizeBytes": 6215960,
+      "batch": 38,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-086-v1",
+      "psalm": 86,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 86 (Variation 1)",
+      "filename": "Psalm.86.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.86.mp3",
+      "sizeBytes": 8221938,
+      "batch": 38,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-086-v2",
+      "psalm": 86,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 86 (Variation 2)",
+      "filename": "Psalm.86.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.86.1.mp3",
+      "sizeBytes": 7072506,
+      "batch": 38,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-087-v1",
+      "psalm": 87,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 87 (Variation 1)",
+      "filename": "Psalm.87.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.87.mp3",
+      "sizeBytes": 1985338,
+      "batch": 38,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-087-v2",
+      "psalm": 87,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 87 (Variation 2)",
+      "filename": "Psalm.87.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.87.1.mp3",
+      "sizeBytes": 2173725,
+      "batch": 38,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-088-v1",
+      "psalm": 88,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 88 (Variation 1)",
+      "filename": "Psalm.88.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.88.mp3",
+      "sizeBytes": 7814666,
+      "batch": 38,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

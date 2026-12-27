@@ -1,0 +1,90 @@
+{
+  "batch": 62,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-142-v2",
+      "psalm": 142,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 142 (Variation 2)",
+      "filename": "Psalm.142.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.142.1.mp3",
+      "sizeBytes": 3950536,
+      "batch": 62,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-143-v1",
+      "psalm": 143,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 143 (Variation 1)",
+      "filename": "Psalm.143.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.143.mp3",
+      "sizeBytes": 6314382,
+      "batch": 62,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-143-v2",
+      "psalm": 143,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 143 (Variation 2)",
+      "filename": "Psalm.143.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.143.1.mp3",
+      "sizeBytes": 4409803,
+      "batch": 62,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-144-v1",
+      "psalm": 144,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 144 (Variation 1)",
+      "filename": "Psalm.144.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.144.mp3",
+      "sizeBytes": 6808435,
+      "batch": 62,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-144-v2",
+      "psalm": 144,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 144 (Variation 2)",
+      "filename": "Psalm.144.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.144.1.mp3",
+      "sizeBytes": 6342536,
+      "batch": 62,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-145-v1",
+      "psalm": 145,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 145 (Variation 1)",
+      "filename": "Psalm.145.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.145.mp3",
+      "sizeBytes": 7551247,
+      "batch": 62,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

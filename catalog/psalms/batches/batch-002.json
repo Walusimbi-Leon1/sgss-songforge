@@ -1,0 +1,90 @@
+{
+  "batch": 2,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-004-v1",
+      "psalm": 4,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 4 (Variation 1)",
+      "filename": "Psalm.4.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.4.mp3",
+      "sizeBytes": 5198356,
+      "batch": 2,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-004-v2",
+      "psalm": 4,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 4 (Variation 2)",
+      "filename": "Psalm.4.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.4.1.mp3",
+      "sizeBytes": 4063489,
+      "batch": 2,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-005-v1",
+      "psalm": 5,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 5 (Variation 1)",
+      "filename": "Psalm.5.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.5.mp3",
+      "sizeBytes": 5381674,
+      "batch": 2,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-005-v2",
+      "psalm": 5,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 5 (Variation 2)",
+      "filename": "Psalm.5.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.5.1.mp3",
+      "sizeBytes": 6006833,
+      "batch": 2,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-006-v1",
+      "psalm": 6,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 6 (Variation 1)",
+      "filename": "Psalm.6.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.mp3",
+      "sizeBytes": 4328700,
+      "batch": 2,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-006-v2",
+      "psalm": 6,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 6 (Variation 2)",
+      "filename": "Psalm.6.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.1.mp3",
+      "sizeBytes": 4849329,
+      "batch": 2,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

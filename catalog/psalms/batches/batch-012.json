@@ -1,0 +1,90 @@
+{
+  "batch": 12,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-023-p2-v1",
+      "psalm": 23,
+      "part": 2,
+      "variation": 1,
+      "title": "Psalm 23 Part 2 (Variation 1)",
+      "filename": "Psalm.23.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.2.mp3",
+      "sizeBytes": 3853306,
+      "batch": 12,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-023-p2-v2",
+      "psalm": 23,
+      "part": 2,
+      "variation": 2,
+      "title": "Psalm 23 Part 2 (Variation 2)",
+      "filename": "Psalm.23.2.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.2.1.mp3",
+      "sizeBytes": 3182496,
+      "batch": 12,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-024-v1",
+      "psalm": 24,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 24 (Variation 1)",
+      "filename": "Psalm24.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm24.mp3",
+      "sizeBytes": 4655815,
+      "batch": 12,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-024-v2",
+      "psalm": 24,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 24 (Variation 2)",
+      "filename": "Psalm.24.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.24.mp3",
+      "sizeBytes": 4655815,
+      "batch": 12,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-024-v3",
+      "psalm": 24,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 24 (Variation 3)",
+      "filename": "Psalm24.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm24.1.mp3",
+      "sizeBytes": 4553318,
+      "batch": 12,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-024-v4",
+      "psalm": 24,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 24 (Variation 4)",
+      "filename": "Psalm.24.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.24.1.mp3",
+      "sizeBytes": 4553318,
+      "batch": 12,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

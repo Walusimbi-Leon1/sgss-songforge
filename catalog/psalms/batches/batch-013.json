@@ -1,0 +1,90 @@
+{
+  "batch": 13,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-025-v1",
+      "psalm": 25,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 25 (Variation 1)",
+      "filename": "Psalm25.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm25.mp3",
+      "sizeBytes": 7682619,
+      "batch": 13,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-025-v2",
+      "psalm": 25,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 25 (Variation 2)",
+      "filename": "Psalm.25.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.25.mp3",
+      "sizeBytes": 7682619,
+      "batch": 13,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-025-v3",
+      "psalm": 25,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 25 (Variation 3)",
+      "filename": "Psalm25.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm25.1.mp3",
+      "sizeBytes": 7797189,
+      "batch": 13,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-025-v4",
+      "psalm": 25,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 25 (Variation 4)",
+      "filename": "Psalm.25.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.25.1.mp3",
+      "sizeBytes": 7797189,
+      "batch": 13,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-026-v1",
+      "psalm": 26,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 26 (Variation 1)",
+      "filename": "Psalm26.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm26.mp3",
+      "sizeBytes": 4491425,
+      "batch": 13,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-026-v2",
+      "psalm": 26,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 26 (Variation 2)",
+      "filename": "Psalm26.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm26.1.mp3",
+      "sizeBytes": 3685572,
+      "batch": 13,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

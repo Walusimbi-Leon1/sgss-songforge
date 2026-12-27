@@ -1,0 +1,90 @@
+{
+  "batch": 55,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-123-v2",
+      "psalm": 123,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 123 (Variation 2)",
+      "filename": "Psalm.123.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.123.1.mp3",
+      "sizeBytes": 2555914,
+      "batch": 55,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-124-v1",
+      "psalm": 124,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 124 (Variation 1)",
+      "filename": "Psalm.124.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.124.mp3",
+      "sizeBytes": 3248137,
+      "batch": 55,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-124-v2",
+      "psalm": 124,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 124 (Variation 2)",
+      "filename": "Psalm.124.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.124.1.mp3",
+      "sizeBytes": 3439624,
+      "batch": 55,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-125-v1",
+      "psalm": 125,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 125 (Variation 1)",
+      "filename": "Psalm.125.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.125.mp3",
+      "sizeBytes": 3116175,
+      "batch": 55,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-125-v2",
+      "psalm": 125,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 125 (Variation 2)",
+      "filename": "Psalm.125.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.125.1.mp3",
+      "sizeBytes": 3845737,
+      "batch": 55,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-126-v1",
+      "psalm": 126,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 126 (Variation 1)",
+      "filename": "Psalm.126.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.126.mp3",
+      "sizeBytes": 1986781,
+      "batch": 55,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

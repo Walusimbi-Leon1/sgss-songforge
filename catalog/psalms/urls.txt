@@ -1,0 +1,682 @@
+# Psalm 1 (2 variations)
+psalm-001-v1 | batch=1 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm1.mp3
+psalm-001-v2 | batch=1 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.1.1.mp3
+
+# Psalm 2 (2 variations)
+psalm-002-v1 | batch=1 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.2.mp3
+psalm-002-v2 | batch=1 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.2.1.mp3
+
+# Psalm 3 (2 variations)
+psalm-003-v1 | batch=1 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.3.mp3
+psalm-003-v2 | batch=1 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.3.1.mp3
+
+# Psalm 4 (2 variations)
+psalm-004-v1 | batch=2 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.4.mp3
+psalm-004-v2 | batch=2 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.4.1.mp3
+
+# Psalm 5 (2 variations)
+psalm-005-v1 | batch=2 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.5.mp3
+psalm-005-v2 | batch=2 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.5.1.mp3
+
+# Psalm 6 (4 variations)
+psalm-006-v1 | batch=2 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.mp3
+psalm-006-v2 | batch=2 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.1.mp3
+psalm-006-v3 | batch=3 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.2.mp3
+psalm-006-v4 | batch=3 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.6.3.mp3
+
+# Psalm 7 (2 variations)
+psalm-007-v1 | batch=3 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.7.mp3
+psalm-007-v2 | batch=3 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.7.1.mp3
+
+# Psalm 8 (4 variations)
+psalm-008-v1 | batch=3 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.mp3
+psalm-008-v2 | batch=3 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.1.mp3
+psalm-008-v3 | batch=4 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.2.mp3
+psalm-008-v4 | batch=4 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.8.3.mp3
+
+# Psalm 9 (6 variations)
+psalm-009-v1 | batch=4 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.mp3
+psalm-009-v2 | batch=4 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.1.mp3
+psalm-009-v3 | batch=4 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.2.mp3
+psalm-009-v4 | batch=4 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.3.mp3
+psalm-009-v5 | batch=5 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.4.mp3
+psalm-009-v6 | batch=5 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.9.5.mp3
+
+# Psalm 10 (4 variations)
+psalm-010-v1 | batch=5 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.10.mp3
+psalm-010-v2 | batch=5 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.10.1.mp3
+psalm-010-v3 | batch=5 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.10.2.mp3
+psalm-010-v4 | batch=5 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.10.3.mp3
+
+# Psalm 11 (4 variations)
+psalm-011-v1 | batch=6 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.11.mp3
+psalm-011-v2 | batch=6 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.11.1.mp3
+psalm-011-v3 | batch=6 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.11.2.mp3
+psalm-011-v4 | batch=6 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.11.3.mp3
+
+# Psalm 12 (2 variations)
+psalm-012-v1 | batch=6 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.12.mp3
+psalm-012-v2 | batch=6 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.12.1.mp3
+
+# Psalm 13 (2 variations)
+psalm-013-v1 | batch=7 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.13.mp3
+psalm-013-v2 | batch=7 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.13.1.mp3
+
+# Psalm 14 (2 variations)
+psalm-014-v1 | batch=7 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.14.mp3
+psalm-014-v2 | batch=7 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.14.1.mp3
+
+# Psalm 15 (2 variations)
+psalm-015-v1 | batch=7 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.15.mp3
+psalm-015-v2 | batch=7 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.15.1.mp3
+
+# Psalm 16 (4 variations)
+psalm-016-v1 | batch=8 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm16.mp3
+psalm-016-v2 | batch=8 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm16.1.mp3
+psalm-016-v3 | batch=8 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.16.2.mp3
+psalm-016-v4 | batch=8 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.16.3.mp3
+
+# Psalm 17 (2 variations)
+psalm-017-v1 | batch=8 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.17.mp3
+psalm-017-v2 | batch=8 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.17.1.mp3
+
+# Psalm 18 (4 variations)
+psalm-018-v1 | batch=9 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.mp3
+psalm-018-p1-v1 | batch=9 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.1.mp3
+psalm-018-p2-v1 | batch=9 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.2.mp3
+psalm-018-p2-v2 | batch=9 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.18.2.1.mp3
+
+# Psalm 19 (2 variations)
+psalm-019-v1 | batch=9 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.19.mp3
+psalm-019-v2 | batch=9 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.19.1.mp3
+
+# Psalm 20 (2 variations)
+psalm-020-v1 | batch=10 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.20.mp3
+psalm-020-v2 | batch=10 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.20.1.mp3
+
+# Psalm 21 (2 variations)
+psalm-021-v1 | batch=10 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.21.mp3
+psalm-021-v2 | batch=10 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.21.1.mp3
+
+# Psalm 22 (6 variations)
+psalm-022-v1 | batch=10 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalms22.mp3
+psalm-022-p1-v1 | batch=10 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalms22.1.mp3
+psalm-022-p1-v2 | batch=11 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.1.1.mp3
+psalm-022-p2-v1 | batch=11 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.2.mp3
+psalm-022-p2-v2 | batch=11 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.2.1.mp3
+psalm-022-p3-v1 | batch=11 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.3.mp3
+
+# Psalm 23 (4 variations)
+psalm-023-v1 | batch=11 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.mp3
+psalm-023-p1-v1 | batch=11 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.1.mp3
+psalm-023-p2-v1 | batch=12 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.2.mp3
+psalm-023-p2-v2 | batch=12 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.2.1.mp3
+
+# Psalm 24 (4 variations)
+psalm-024-v1 | batch=12 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm24.mp3
+psalm-024-v2 | batch=12 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.24.mp3
+psalm-024-v3 | batch=12 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm24.1.mp3
+psalm-024-v4 | batch=12 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.24.1.mp3
+
+# Psalm 25 (4 variations)
+psalm-025-v1 | batch=13 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm25.mp3
+psalm-025-v2 | batch=13 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.25.mp3
+psalm-025-v3 | batch=13 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm25.1.mp3
+psalm-025-v4 | batch=13 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.25.1.mp3
+
+# Psalm 26 (4 variations)
+psalm-026-v1 | batch=13 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm26.mp3
+psalm-026-v2 | batch=13 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm26.1.mp3
+psalm-026-v3 | batch=14 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.26.2.mp3
+psalm-026-v4 | batch=14 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.26.3.mp3
+
+# Psalm 27 (2 variations)
+psalm-027-v1 | batch=14 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.27.mp3
+psalm-027-v2 | batch=14 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.27.1.mp3
+
+# Psalm 28 (2 variations)
+psalm-028-v1 | batch=14 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.28.mp3
+psalm-028-v2 | batch=14 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.28.1.mp3
+
+# Psalm 29 (2 variations)
+psalm-029-v1 | batch=15 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.29.mp3
+psalm-029-v2 | batch=15 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.29.1.mp3
+
+# Psalm 30 (2 variations)
+psalm-030-v1 | batch=15 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.30.mp3
+psalm-030-v2 | batch=15 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.30.1.mp3
+
+# Psalm 31 (2 variations)
+psalm-031-v1 | batch=15 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.31.mp3
+psalm-031-v2 | batch=15 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.31.1.mp3
+
+# Psalm 32 (2 variations)
+psalm-032-v1 | batch=16 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.32.mp3
+psalm-032-v2 | batch=16 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.32.1.mp3
+
+# Psalm 33 (2 variations)
+psalm-033-v1 | batch=16 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.33.mp3
+psalm-033-v2 | batch=16 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.33.1.mp3
+
+# Psalm 34 (2 variations)
+psalm-034-v1 | batch=16 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.34.mp3
+psalm-034-v2 | batch=16 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.34.1.mp3
+
+# Psalm 35 (4 variations)
+psalm-035-p1-v1 | batch=17 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.35.1.mp3
+psalm-035-p1-v2 | batch=17 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.35.1.1.mp3
+psalm-035-p2-v1 | batch=17 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.35.2.mp3
+psalm-035-p2-v2 | batch=17 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.35.2.1.mp3
+
+# Psalm 36 (4 variations)
+psalm-036-v1 | batch=17 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.36.mp3
+psalm-036-v2 | batch=17 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.36.1.mp3
+psalm-036-v3 | batch=18 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.36.2.mp3
+psalm-036-v4 | batch=18 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.36.3.mp3
+
+# Psalm 37 (6 variations)
+psalm-037-v1 | batch=18 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.mp3
+psalm-037-p1-v1 | batch=18 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.1.mp3
+psalm-037-p1-v2 | batch=18 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.1.1.mp3
+psalm-037-p2-v1 | batch=18 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.2.mp3
+psalm-037-p2-v2 | batch=19 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.2.1.mp3
+psalm-037-p3-v1 | batch=19 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.3.mp3
+
+# Psalm 38 (4 variations)
+psalm-038-v1 | batch=19 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm38.mp3
+psalm-038-v2 | batch=19 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.38.1.mp3
+psalm-038-v3 | batch=19 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.38.2.mp3
+psalm-038-v4 | batch=19 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.38.3.mp3
+
+# Psalm 39 (2 variations)
+psalm-039-v1 | batch=20 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.39.mp3
+psalm-039-v2 | batch=20 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.39.1.mp3
+
+# Psalm 40 (3 variations)
+psalm-040-v1 | batch=20 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.40.mp3
+psalm-040-v2 | batch=20 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.40.1.mp3
+psalm-040-v3 | batch=20 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.40.2.mp3
+
+# Psalm 41 (4 variations)
+psalm-041-v1 | batch=20 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalms41.mp3
+psalm-041-v2 | batch=21 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalms41.1.mp3
+psalm-041-v3 | batch=21 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.41.2.mp3
+psalm-041-v4 | batch=21 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.41.3.mp3
+
+# Psalm 42 (2 variations)
+psalm-042-v1 | batch=21 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.42.mp3
+psalm-042-v2 | batch=21 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.42.1.mp3
+
+# Psalm 43 (2 variations)
+psalm-043-v1 | batch=21 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.43.mp3
+psalm-043-v2 | batch=22 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.43.1.mp3
+
+# Psalm 44 (4 variations)
+psalm-044-p1-v1 | batch=22 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.44.1.mp3
+psalm-044-p1-v2 | batch=22 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.44.1.1.mp3
+psalm-044-p2-v1 | batch=22 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.44.2.mp3
+psalm-044-p2-v2 | batch=22 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.44.2.1.mp3
+
+# Psalm 45 (2 variations)
+psalm-045-v1 | batch=22 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.45.mp3
+psalm-045-v2 | batch=23 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.45.1.mp3
+
+# Psalm 46 (2 variations)
+psalm-046-v1 | batch=23 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.46.mp3
+psalm-046-v2 | batch=23 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.46.1.mp3
+
+# Psalm 47 (2 variations)
+psalm-047-v1 | batch=23 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.47.mp3
+psalm-047-v2 | batch=23 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.47.1.mp3
+
+# Psalm 48 (2 variations)
+psalm-048-v1 | batch=23 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.48.mp3
+psalm-048-v2 | batch=24 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.48.1.mp3
+
+# Psalm 49 (4 variations)
+psalm-049-v1 | batch=24 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.49.mp3
+psalm-049-p1-v1 | batch=24 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.49.1.mp3
+psalm-049-p1-v2 | batch=24 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.49.1.1.mp3
+psalm-049-p2-v1 | batch=24 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.49.2.mp3
+
+# Psalm 50 (2 variations)
+psalm-050-v1 | batch=24 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.50.mp3
+psalm-050-v2 | batch=25 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.50.1.mp3
+
+# Psalm 51 (2 variations)
+psalm-051-v1 | batch=25 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm51.mp3
+psalm-051-v2 | batch=25 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.51.1.mp3
+
+# Psalm 52 (2 variations)
+psalm-052-v1 | batch=25 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm52.mp3
+psalm-052-v2 | batch=25 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.52.1.mp3
+
+# Psalm 53 (2 variations)
+psalm-053-v1 | batch=25 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm53.mp3
+psalm-053-v2 | batch=26 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.53.1.mp3
+
+# Psalm 54 (2 variations)
+psalm-054-v1 | batch=26 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.54.mp3
+psalm-054-v2 | batch=26 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.54.1.mp3
+
+# Psalm 55 (2 variations)
+psalm-055-v1 | batch=26 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.55.mp3
+psalm-055-v2 | batch=26 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.55.1.mp3
+
+# Psalm 56 (2 variations)
+psalm-056-v1 | batch=26 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.56.mp3
+psalm-056-v2 | batch=27 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.56.1.mp3
+
+# Psalm 57 (2 variations)
+psalm-057-v1 | batch=27 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.57.mp3
+psalm-057-v2 | batch=27 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.57.1.mp3
+
+# Psalm 58 (2 variations)
+psalm-058-v1 | batch=27 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.58.mp3
+psalm-058-v2 | batch=27 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.58.1.mp3
+
+# Psalm 59 (2 variations)
+psalm-059-v1 | batch=27 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.59.mp3
+psalm-059-v2 | batch=28 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.59.1.mp3
+
+# Psalm 60 (2 variations)
+psalm-060-v1 | batch=28 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.60.mp3
+psalm-060-v2 | batch=28 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.60.1.mp3
+
+# Psalm 61 (2 variations)
+psalm-061-v1 | batch=28 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.61.mp3
+psalm-061-v2 | batch=28 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.61.1.mp3
+
+# Psalm 62 (2 variations)
+psalm-062-v1 | batch=28 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.62.mp3
+psalm-062-v2 | batch=29 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.62.1.mp3
+
+# Psalm 63 (2 variations)
+psalm-063-v1 | batch=29 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.63.mp3
+psalm-063-v2 | batch=29 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.63.1.mp3
+
+# Psalm 64 (2 variations)
+psalm-064-v1 | batch=29 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.64.mp3
+psalm-064-v2 | batch=29 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.64.1.mp3
+
+# Psalm 65 (2 variations)
+psalm-065-v1 | batch=29 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.65.mp3
+psalm-065-v2 | batch=30 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.65.1.mp3
+
+# Psalm 66 (2 variations)
+psalm-066-v1 | batch=30 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.66.mp3
+psalm-066-v2 | batch=30 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.66.1.mp3
+
+# Psalm 67 (2 variations)
+psalm-067-v1 | batch=30 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.67.mp3
+psalm-067-v2 | batch=30 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.67.1.mp3
+
+# Psalm 68 (2 variations)
+psalm-068-v1 | batch=30 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.68.mp3
+psalm-068-v2 | batch=31 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.68.1.mp3
+
+# Psalm 69 (2 variations)
+psalm-069-v1 | batch=31 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.69.mp3
+psalm-069-v2 | batch=31 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.69.1.mp3
+
+# Psalm 70 (2 variations)
+psalm-070-v1 | batch=31 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.70.mp3
+psalm-070-v2 | batch=31 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.70.1.mp3
+
+# Psalm 71 (2 variations)
+psalm-071-v1 | batch=31 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.71.mp3
+psalm-071-v2 | batch=32 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.71.1.mp3
+
+# Psalm 72 (2 variations)
+psalm-072-v1 | batch=32 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.72.mp3
+psalm-072-v2 | batch=32 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.72.1.mp3
+
+# Psalm 73 (2 variations)
+psalm-073-v1 | batch=32 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.73.mp3
+psalm-073-v2 | batch=32 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.73.1.mp3
+
+# Psalm 74 (2 variations)
+psalm-074-v1 | batch=32 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.74.mp3
+psalm-074-v2 | batch=33 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.74.1.mp3
+
+# Psalm 75 (2 variations)
+psalm-075-v1 | batch=33 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.75.mp3
+psalm-075-v2 | batch=33 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.75.1.mp3
+
+# Psalm 76 (2 variations)
+psalm-076-v1 | batch=33 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.76.mp3
+psalm-076-v2 | batch=33 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.76.1.mp3
+
+# Psalm 77 (2 variations)
+psalm-077-v1 | batch=33 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.77.mp3
+psalm-077-v2 | batch=34 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.77.1.mp3
+
+# Psalm 78 (10 variations)
+psalm-078-v1 | batch=34 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.mp3
+psalm-078-p1-v1 | batch=34 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.mp3
+psalm-078-p1-v2 | batch=34 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.1.mp3
+psalm-078-p1-v3 | batch=34 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.2.mp3
+psalm-078-p1-v4 | batch=34 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.3.mp3
+psalm-078-p1-v5 | batch=35 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.1.4.mp3
+psalm-078-p2-v1 | batch=35 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.2.mp3
+psalm-078-p2-v2 | batch=35 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.2.1.mp3
+psalm-078-p3-v1 | batch=35 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.3.mp3
+psalm-078-p4-v1 | batch=35 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.78.4.mp3
+
+# Psalm 79 (2 variations)
+psalm-079-v1 | batch=35 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.79.mp3
+psalm-079-v2 | batch=36 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.79.1.mp3
+
+# Psalm 80 (2 variations)
+psalm-080-v1 | batch=36 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.80.mp3
+psalm-080-v2 | batch=36 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.80.1.mp3
+
+# Psalm 81 (2 variations)
+psalm-081-v1 | batch=36 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.81.mp3
+psalm-081-v2 | batch=36 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.81.1.mp3
+
+# Psalm 82 (2 variations)
+psalm-082-v1 | batch=36 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.82.mp3
+psalm-082-v2 | batch=37 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.82.1.mp3
+
+# Psalm 83 (2 variations)
+psalm-083-v1 | batch=37 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.83.mp3
+psalm-083-v2 | batch=37 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.83.1.mp3
+
+# Psalm 84 (2 variations)
+psalm-084-v1 | batch=37 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.84.mp3
+psalm-084-v2 | batch=37 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.84.1.mp3
+
+# Psalm 85 (2 variations)
+psalm-085-v1 | batch=37 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.85.mp3
+psalm-085-v2 | batch=38 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.85.1.mp3
+
+# Psalm 86 (2 variations)
+psalm-086-v1 | batch=38 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.86.mp3
+psalm-086-v2 | batch=38 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.86.1.mp3
+
+# Psalm 87 (2 variations)
+psalm-087-v1 | batch=38 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.87.mp3
+psalm-087-v2 | batch=38 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.87.1.mp3
+
+# Psalm 88 (2 variations)
+psalm-088-v1 | batch=38 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.88.mp3
+psalm-088-v2 | batch=39 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.88.1.mp3
+
+# Psalm 89 (4 variations)
+psalm-089-v1 | batch=39 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.mp3
+psalm-089-p1-v1 | batch=39 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.1.mp3
+psalm-089-p2-v1 | batch=39 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.2.mp3
+psalm-089-p2-v2 | batch=39 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.2.1.mp3
+
+# Psalm 90 (2 variations)
+psalm-090-v1 | batch=39 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.90.mp3
+psalm-090-v2 | batch=40 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.90.1.mp3
+
+# Psalm 91 (2 variations)
+psalm-091-v1 | batch=40 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.91.mp3
+psalm-091-v2 | batch=40 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.91.1.mp3
+
+# Psalm 92 (2 variations)
+psalm-092-v1 | batch=40 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.92.mp3
+psalm-092-v2 | batch=40 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.92.1.mp3
+
+# Psalm 93 (2 variations)
+psalm-093-v1 | batch=40 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.93.mp3
+psalm-093-v2 | batch=41 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.93.1.mp3
+
+# Psalm 94 (2 variations)
+psalm-094-v1 | batch=41 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.94.mp3
+psalm-094-v2 | batch=41 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.94.1.mp3
+
+# Psalm 95 (2 variations)
+psalm-095-v1 | batch=41 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.95.mp3
+psalm-095-v2 | batch=41 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.95.1.mp3
+
+# Psalm 96 (2 variations)
+psalm-096-v1 | batch=41 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.96.mp3
+psalm-096-v2 | batch=42 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.96.1.mp3
+
+# Psalm 97 (2 variations)
+psalm-097-v1 | batch=42 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.97.mp3
+psalm-097-v2 | batch=42 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.97.1.mp3
+
+# Psalm 98 (2 variations)
+psalm-098-v1 | batch=42 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.98.mp3
+psalm-098-v2 | batch=42 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.98.1.mp3
+
+# Psalm 99 (2 variations)
+psalm-099-v1 | batch=42 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.99.mp3
+psalm-099-v2 | batch=43 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.99.1.mp3
+
+# Psalm 100 (2 variations)
+psalm-100-v1 | batch=43 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.100.mp3
+psalm-100-v2 | batch=43 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.100.1.mp3
+
+# Psalm 101 (2 variations)
+psalm-101-v1 | batch=43 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.101.mp3
+psalm-101-v2 | batch=43 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.101.1.mp3
+
+# Psalm 102 (4 variations)
+psalm-102-p1-v1 | batch=43 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.102.1.mp3
+psalm-102-p1-v2 | batch=44 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.102.1.1.mp3
+psalm-102-p2-v1 | batch=44 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.102.2.mp3
+psalm-102-p2-v2 | batch=44 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.102.2.1.mp3
+
+# Psalm 103 (2 variations)
+psalm-103-v1 | batch=44 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.103.mp3
+psalm-103-v2 | batch=44 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.103.1.mp3
+
+# Psalm 104 (4 variations)
+psalm-104-p1-v1 | batch=44 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.104.1.mp3
+psalm-104-p1-v2 | batch=45 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.104.1.1.mp3
+psalm-104-p2-v1 | batch=45 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.104.2.mp3
+psalm-104-p2-v2 | batch=45 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.104.2.1.mp3
+
+# Psalm 105 (4 variations)
+psalm-105-p1-v1 | batch=45 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.105.1.mp3
+psalm-105-p1-v2 | batch=45 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.105.1.1.mp3
+psalm-105-p2-v1 | batch=45 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.105.2.mp3
+psalm-105-p2-v2 | batch=46 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.105.2.1.mp3
+
+# Psalm 106 (2 variations)
+psalm-106-p1-v1 | batch=46 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.106.1.mp3
+psalm-106-p1-v2 | batch=46 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.106.1.1.mp3
+
+# Psalm 107 (4 variations)
+psalm-107-p1-v1 | batch=46 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.1.mp3
+psalm-107-p1-v2 | batch=46 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.1.1.mp3
+psalm-107-p2-v1 | batch=46 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.2.mp3
+psalm-107-p2-v2 | batch=47 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.2.1.mp3
+
+# Psalm 108 (2 variations)
+psalm-108-v1 | batch=47 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.108.mp3
+psalm-108-v2 | batch=47 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.108.1.mp3
+
+# Psalm 109 (4 variations)
+psalm-109-p1-v1 | batch=47 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.109.1.mp3
+psalm-109-p1-v2 | batch=47 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.109.1.1.mp3
+psalm-109-p2-v1 | batch=47 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.109.2.mp3
+psalm-109-p2-v2 | batch=48 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.109.2.1.mp3
+
+# Psalm 110 (2 variations)
+psalm-110-v1 | batch=48 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.110.mp3
+psalm-110-v2 | batch=48 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.110.1.mp3
+
+# Psalm 111 (2 variations)
+psalm-111-v1 | batch=48 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.111.mp3
+psalm-111-v2 | batch=48 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.111.1.mp3
+
+# Psalm 112 (2 variations)
+psalm-112-v1 | batch=48 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.112.mp3
+psalm-112-v2 | batch=49 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.112.1.mp3
+
+# Psalm 113 (2 variations)
+psalm-113-v1 | batch=49 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.113.mp3
+psalm-113-v2 | batch=49 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.113.1.mp3
+
+# Psalm 114 (2 variations)
+psalm-114-v1 | batch=49 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.114.mp3
+psalm-114-v2 | batch=49 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.114.1.mp3
+
+# Psalm 115 (2 variations)
+psalm-115-v1 | batch=49 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.115.mp3
+psalm-115-v2 | batch=50 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.115.1.mp3
+
+# Psalm 116 (2 variations)
+psalm-116-v1 | batch=50 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.116.mp3
+psalm-116-v2 | batch=50 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.116.1.mp3
+
+# Psalm 117 (2 variations)
+psalm-117-v1 | batch=50 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.117.mp3
+psalm-117-v2 | batch=50 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.117.1.mp3
+
+# Psalm 118 (4 variations)
+psalm-118-p1-v1 | batch=50 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.118.1.mp3
+psalm-118-p1-v2 | batch=51 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.118.1.1.mp3
+psalm-118-p2-v1 | batch=51 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.118.2.mp3
+psalm-118-p2-v2 | batch=51 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.118.2.1.mp3
+
+# Psalm 119 (14 variations)
+psalm-119-v1 | batch=51 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.mp3
+psalm-119-p1-v1 | batch=51 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.1.mp3
+psalm-119-p1-v2 | batch=51 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.1.1.mp3
+psalm-119-p1-v3 | batch=52 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.1.2.mp3
+psalm-119-p2-v1 | batch=52 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.2.mp3
+psalm-119-p2-v2 | batch=52 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.2.1.mp3
+psalm-119-p3-v1 | batch=52 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.3.mp3
+psalm-119-p3-v2 | batch=52 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.3.1.mp3
+psalm-119-p4-v1 | batch=52 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.4.mp3
+psalm-119-p4-v2 | batch=53 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.4.1.mp3
+psalm-119-p4-v3 | batch=53 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.4.2.mp3
+psalm-119-p4-v4 | batch=53 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.4.3.mp3
+psalm-119-p5-v1 | batch=53 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.5.mp3
+psalm-119-p5-v2 | batch=53 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.119.5.1.mp3
+
+# Psalm 120 (2 variations)
+psalm-120-v1 | batch=53 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.120.mp3
+psalm-120-v2 | batch=54 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.120.1.mp3
+
+# Psalm 121 (2 variations)
+psalm-121-v1 | batch=54 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.121.mp3
+psalm-121-v2 | batch=54 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.121.1.mp3
+
+# Psalm 122 (2 variations)
+psalm-122-v1 | batch=54 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.122.mp3
+psalm-122-v2 | batch=54 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.122.1.mp3
+
+# Psalm 123 (2 variations)
+psalm-123-v1 | batch=54 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.123.mp3
+psalm-123-v2 | batch=55 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.123.1.mp3
+
+# Psalm 124 (2 variations)
+psalm-124-v1 | batch=55 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.124.mp3
+psalm-124-v2 | batch=55 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.124.1.mp3
+
+# Psalm 125 (2 variations)
+psalm-125-v1 | batch=55 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.125.mp3
+psalm-125-v2 | batch=55 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.125.1.mp3
+
+# Psalm 126 (2 variations)
+psalm-126-v1 | batch=55 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.126.mp3
+psalm-126-v2 | batch=56 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.126.1.mp3
+
+# Psalm 127 (2 variations)
+psalm-127-v1 | batch=56 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.127.mp3
+psalm-127-v2 | batch=56 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.127.1.mp3
+
+# Psalm 128 (2 variations)
+psalm-128-v1 | batch=56 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.128.mp3
+psalm-128-v2 | batch=56 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.128.1.mp3
+
+# Psalm 129 (2 variations)
+psalm-129-v1 | batch=56 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.129.mp3
+psalm-129-v2 | batch=57 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.129.1.mp3
+
+# Psalm 130 (2 variations)
+psalm-130-v1 | batch=57 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.130.mp3
+psalm-130-v2 | batch=57 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.130.1.mp3
+
+# Psalm 131 (2 variations)
+psalm-131-v1 | batch=57 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.131.mp3
+psalm-131-v2 | batch=57 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.131.1.mp3
+
+# Psalm 132 (2 variations)
+psalm-132-v1 | batch=57 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.132.mp3
+psalm-132-v2 | batch=58 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.132.1.mp3
+
+# Psalm 133 (2 variations)
+psalm-133-v1 | batch=58 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.133.mp3
+psalm-133-v2 | batch=58 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.133.1.mp3
+
+# Psalm 134 (2 variations)
+psalm-134-v1 | batch=58 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.134.mp3
+psalm-134-v2 | batch=58 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.134.1.mp3
+
+# Psalm 135 (2 variations)
+psalm-135-v1 | batch=58 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.135.mp3
+psalm-135-v2 | batch=59 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.135.1.mp3
+
+# Psalm 136 (4 variations)
+psalm-136-v1 | batch=59 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.136.mp3
+psalm-136-p1-v1 | batch=59 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.136.1.mp3
+psalm-136-p1-v2 | batch=59 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.136.1.1.mp3
+psalm-136-p1-v3 | batch=59 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.136.1.2.mp3
+
+# Psalm 137 (2 variations)
+psalm-137-v1 | batch=59 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.137.mp3
+psalm-137-v2 | batch=60 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.137.1.mp3
+
+# Psalm 138 (2 variations)
+psalm-138-v1 | batch=60 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.138.mp3
+psalm-138-v2 | batch=60 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.138.1.mp3
+
+# Psalm 139 (4 variations)
+psalm-139-p1-v1 | batch=60 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.139.1.mp3
+psalm-139-p1-v2 | batch=60 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.139.1.1.mp3
+psalm-139-p2-v1 | batch=60 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.139.2.mp3
+psalm-139-p2-v2 | batch=61 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.139.2.1.mp3
+
+# Psalm 140 (2 variations)
+psalm-140-v1 | batch=61 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.140.mp3
+psalm-140-v2 | batch=61 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.140.1.mp3
+
+# Psalm 141 (2 variations)
+psalm-141-v1 | batch=61 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.141.mp3
+psalm-141-v2 | batch=61 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.141.1.mp3
+
+# Psalm 142 (2 variations)
+psalm-142-v1 | batch=61 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.142.mp3
+psalm-142-v2 | batch=62 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.142.1.mp3
+
+# Psalm 143 (2 variations)
+psalm-143-v1 | batch=62 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.143.mp3
+psalm-143-v2 | batch=62 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.143.1.mp3
+
+# Psalm 144 (2 variations)
+psalm-144-v1 | batch=62 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.144.mp3
+psalm-144-v2 | batch=62 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.144.1.mp3
+
+# Psalm 145 (2 variations)
+psalm-145-v1 | batch=62 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.145.mp3
+psalm-145-v2 | batch=63 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.145.1.mp3
+
+# Psalm 146 (2 variations)
+psalm-146-v1 | batch=63 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.146.mp3
+psalm-146-v2 | batch=63 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.146.1.mp3
+
+# Psalm 147 (2 variations)
+psalm-147-v1 | batch=63 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.147.mp3
+psalm-147-v2 | batch=63 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.147.1.mp3
+
+# Psalm 148 (2 variations)
+psalm-148-v1 | batch=63 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.148.mp3
+psalm-148-v2 | batch=64 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.148.1.mp3
+
+# Psalm 149 (2 variations)
+psalm-149-v1 | batch=64 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.149.mp3
+psalm-149-v2 | batch=64 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.149.1.mp3
+
+# Psalm 150 (2 variations)
+psalm-150-v1 | batch=64 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.150.mp3
+psalm-150-v2 | batch=64 | https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.150.1.mp3

@@ -1,0 +1,90 @@
+{
+  "batch": 18,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-036-v3",
+      "psalm": 36,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 36 (Variation 3)",
+      "filename": "Psalm.36.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.36.2.mp3",
+      "sizeBytes": 4988800,
+      "batch": 18,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-036-v4",
+      "psalm": 36,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 36 (Variation 4)",
+      "filename": "Psalm.36.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.36.3.mp3",
+      "sizeBytes": 6053936,
+      "batch": 18,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-037-v1",
+      "psalm": 37,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 37 (Variation 1)",
+      "filename": "Psalm.37.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.mp3",
+      "sizeBytes": 7587381,
+      "batch": 18,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-037-p1-v1",
+      "psalm": 37,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 37 Part 1 (Variation 1)",
+      "filename": "Psalm.37.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.1.mp3",
+      "sizeBytes": 10071865,
+      "batch": 18,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-037-p1-v2",
+      "psalm": 37,
+      "part": 1,
+      "variation": 2,
+      "title": "Psalm 37 Part 1 (Variation 2)",
+      "filename": "Psalm.37.1.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.1.1.mp3",
+      "sizeBytes": 7551021,
+      "batch": 18,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-037-p2-v1",
+      "psalm": 37,
+      "part": 2,
+      "variation": 1,
+      "title": "Psalm 37 Part 2 (Variation 1)",
+      "filename": "Psalm.37.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.2.mp3",
+      "sizeBytes": 7335643,
+      "batch": 18,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

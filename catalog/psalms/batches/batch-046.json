@@ -1,0 +1,90 @@
+{
+  "batch": 46,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-105-p2-v2",
+      "psalm": 105,
+      "part": 2,
+      "variation": 2,
+      "title": "Psalm 105 Part 2 (Variation 2)",
+      "filename": "Psalm.105.2.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.105.2.1.mp3",
+      "sizeBytes": 7021385,
+      "batch": 46,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-106-p1-v1",
+      "psalm": 106,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 106 Part 1 (Variation 1)",
+      "filename": "Psalm.106.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.106.1.mp3",
+      "sizeBytes": 9768774,
+      "batch": 46,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-106-p1-v2",
+      "psalm": 106,
+      "part": 1,
+      "variation": 2,
+      "title": "Psalm 106 Part 1 (Variation 2)",
+      "filename": "Psalm.106.1.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.106.1.1.mp3",
+      "sizeBytes": 10917015,
+      "batch": 46,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-107-p1-v1",
+      "psalm": 107,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 107 Part 1 (Variation 1)",
+      "filename": "Psalm.107.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.1.mp3",
+      "sizeBytes": 7454111,
+      "batch": 46,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-107-p1-v2",
+      "psalm": 107,
+      "part": 1,
+      "variation": 2,
+      "title": "Psalm 107 Part 1 (Variation 2)",
+      "filename": "Psalm.107.1.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.1.1.mp3",
+      "sizeBytes": 8026462,
+      "batch": 46,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-107-p2-v1",
+      "psalm": 107,
+      "part": 2,
+      "variation": 1,
+      "title": "Psalm 107 Part 2 (Variation 1)",
+      "filename": "Psalm.107.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.2.mp3",
+      "sizeBytes": 7589853,
+      "batch": 46,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

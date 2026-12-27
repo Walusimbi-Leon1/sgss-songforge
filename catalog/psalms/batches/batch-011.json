@@ -1,0 +1,90 @@
+{
+  "batch": 11,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-022-p1-v2",
+      "psalm": 22,
+      "part": 1,
+      "variation": 2,
+      "title": "Psalm 22 Part 1 (Variation 2)",
+      "filename": "Psalm.22.1.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.1.1.mp3",
+      "sizeBytes": 8582937,
+      "batch": 11,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-022-p2-v1",
+      "psalm": 22,
+      "part": 2,
+      "variation": 1,
+      "title": "Psalm 22 Part 2 (Variation 1)",
+      "filename": "Psalm.22.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.2.mp3",
+      "sizeBytes": 7145387,
+      "batch": 11,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-022-p2-v2",
+      "psalm": 22,
+      "part": 2,
+      "variation": 2,
+      "title": "Psalm 22 Part 2 (Variation 2)",
+      "filename": "Psalm.22.2.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.2.1.mp3",
+      "sizeBytes": 4647582,
+      "batch": 11,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-022-p3-v1",
+      "psalm": 22,
+      "part": 3,
+      "variation": 1,
+      "title": "Psalm 22 Part 3 (Variation 1)",
+      "filename": "Psalm.22.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.22.3.mp3",
+      "sizeBytes": 7784049,
+      "batch": 11,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-023-v1",
+      "psalm": 23,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 23 (Variation 1)",
+      "filename": "Psalm.23.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.mp3",
+      "sizeBytes": 4699418,
+      "batch": 11,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-023-p1-v1",
+      "psalm": 23,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 23 Part 1 (Variation 1)",
+      "filename": "Psalm.23.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.23.1.mp3",
+      "sizeBytes": 4319660,
+      "batch": 11,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

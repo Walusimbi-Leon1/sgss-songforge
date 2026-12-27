@@ -1,0 +1,90 @@
+{
+  "batch": 58,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-132-v2",
+      "psalm": 132,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 132 (Variation 2)",
+      "filename": "Psalm.132.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.132.1.mp3",
+      "sizeBytes": 5992409,
+      "batch": 58,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-133-v1",
+      "psalm": 133,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 133 (Variation 1)",
+      "filename": "Psalm.133.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.133.mp3",
+      "sizeBytes": 2106431,
+      "batch": 58,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-133-v2",
+      "psalm": 133,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 133 (Variation 2)",
+      "filename": "Psalm.133.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.133.1.mp3",
+      "sizeBytes": 2447627,
+      "batch": 58,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-134-v1",
+      "psalm": 134,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 134 (Variation 1)",
+      "filename": "Psalm.134.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.134.mp3",
+      "sizeBytes": 6254041,
+      "batch": 58,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-134-v2",
+      "psalm": 134,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 134 (Variation 2)",
+      "filename": "Psalm.134.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.134.1.mp3",
+      "sizeBytes": 6044895,
+      "batch": 58,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-135-v1",
+      "psalm": 135,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 135 (Variation 1)",
+      "filename": "Psalm.135.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.135.mp3",
+      "sizeBytes": 6663268,
+      "batch": 58,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

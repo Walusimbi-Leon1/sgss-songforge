@@ -1,0 +1,90 @@
+{
+  "batch": 16,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-032-v1",
+      "psalm": 32,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 32 (Variation 1)",
+      "filename": "Psalm.32.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.32.mp3",
+      "sizeBytes": 6818808,
+      "batch": 16,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-032-v2",
+      "psalm": 32,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 32 (Variation 2)",
+      "filename": "Psalm.32.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.32.1.mp3",
+      "sizeBytes": 8304316,
+      "batch": 16,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-033-v1",
+      "psalm": 33,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 33 (Variation 1)",
+      "filename": "Psalm.33.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.33.mp3",
+      "sizeBytes": 5485005,
+      "batch": 16,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-033-v2",
+      "psalm": 33,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 33 (Variation 2)",
+      "filename": "Psalm.33.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.33.1.mp3",
+      "sizeBytes": 4302707,
+      "batch": 16,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-034-v1",
+      "psalm": 34,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 34 (Variation 1)",
+      "filename": "Psalm.34.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.34.mp3",
+      "sizeBytes": 6026823,
+      "batch": 16,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-034-v2",
+      "psalm": 34,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 34 (Variation 2)",
+      "filename": "Psalm.34.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.34.1.mp3",
+      "sizeBytes": 7827171,
+      "batch": 16,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

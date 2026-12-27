@@ -1,0 +1,90 @@
+{
+  "batch": 41,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-093-v2",
+      "psalm": 93,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 93 (Variation 2)",
+      "filename": "Psalm.93.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.93.1.mp3",
+      "sizeBytes": 2349240,
+      "batch": 41,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-094-v1",
+      "psalm": 94,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 94 (Variation 1)",
+      "filename": "Psalm.94.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.94.mp3",
+      "sizeBytes": 7278938,
+      "batch": 41,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-094-v2",
+      "psalm": 94,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 94 (Variation 2)",
+      "filename": "Psalm.94.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.94.1.mp3",
+      "sizeBytes": 6819602,
+      "batch": 41,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-095-v1",
+      "psalm": 95,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 95 (Variation 1)",
+      "filename": "Psalm.95.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.95.mp3",
+      "sizeBytes": 4963247,
+      "batch": 41,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-095-v2",
+      "psalm": 95,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 95 (Variation 2)",
+      "filename": "Psalm.95.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.95.1.mp3",
+      "sizeBytes": 5176849,
+      "batch": 41,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-096-v1",
+      "psalm": 96,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 96 (Variation 1)",
+      "filename": "Psalm.96.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.96.mp3",
+      "sizeBytes": 4073047,
+      "batch": 41,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

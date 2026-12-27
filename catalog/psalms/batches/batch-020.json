@@ -1,0 +1,90 @@
+{
+  "batch": 20,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-039-v1",
+      "psalm": 39,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 39 (Variation 1)",
+      "filename": "Psalm.39.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.39.mp3",
+      "sizeBytes": 7388212,
+      "batch": 20,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-039-v2",
+      "psalm": 39,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 39 (Variation 2)",
+      "filename": "Psalm.39.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.39.1.mp3",
+      "sizeBytes": 6834849,
+      "batch": 20,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-040-v1",
+      "psalm": 40,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 40 (Variation 1)",
+      "filename": "Psalm.40.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.40.mp3",
+      "sizeBytes": 9409746,
+      "batch": 20,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-040-v2",
+      "psalm": 40,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 40 (Variation 2)",
+      "filename": "Psalm.40.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.40.1.mp3",
+      "sizeBytes": 9999255,
+      "batch": 20,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-040-v3",
+      "psalm": 40,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 40 (Variation 3)",
+      "filename": "Psalm.40.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.40.2.mp3",
+      "sizeBytes": 5774189,
+      "batch": 20,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-041-v1",
+      "psalm": 41,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 41 (Variation 1)",
+      "filename": "Psalms41.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalms41.mp3",
+      "sizeBytes": 5437316,
+      "batch": 20,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "batch": 26,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-053-v2",
+      "psalm": 53,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 53 (Variation 2)",
+      "filename": "Psalm.53.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.53.1.mp3",
+      "sizeBytes": 2018636,
+      "batch": 26,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-054-v1",
+      "psalm": 54,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 54 (Variation 1)",
+      "filename": "Psalm.54.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.54.mp3",
+      "sizeBytes": 3142181,
+      "batch": 26,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-054-v2",
+      "psalm": 54,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 54 (Variation 2)",
+      "filename": "Psalm.54.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.54.1.mp3",
+      "sizeBytes": 3893380,
+      "batch": 26,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-055-v1",
+      "psalm": 55,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 55 (Variation 1)",
+      "filename": "Psalm.55.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.55.mp3",
+      "sizeBytes": 5368718,
+      "batch": 26,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-055-v2",
+      "psalm": 55,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 55 (Variation 2)",
+      "filename": "Psalm.55.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.55.1.mp3",
+      "sizeBytes": 6109256,
+      "batch": 26,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-056-v1",
+      "psalm": 56,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 56 (Variation 1)",
+      "filename": "Psalm.56.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.56.mp3",
+      "sizeBytes": 6316890,
+      "batch": 26,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

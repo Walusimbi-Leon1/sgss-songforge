@@ -1,0 +1,90 @@
+{
+  "batch": 19,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-037-p2-v2",
+      "psalm": 37,
+      "part": 2,
+      "variation": 2,
+      "title": "Psalm 37 Part 2 (Variation 2)",
+      "filename": "Psalm.37.2.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.2.1.mp3",
+      "sizeBytes": 8245248,
+      "batch": 19,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-037-p3-v1",
+      "psalm": 37,
+      "part": 3,
+      "variation": 1,
+      "title": "Psalm 37 Part 3 (Variation 1)",
+      "filename": "Psalm.37.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.37.3.mp3",
+      "sizeBytes": 7480122,
+      "batch": 19,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-038-v1",
+      "psalm": 38,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 38 (Variation 1)",
+      "filename": "Psalm38.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm38.mp3",
+      "sizeBytes": 7499409,
+      "batch": 19,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-038-v2",
+      "psalm": 38,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 38 (Variation 2)",
+      "filename": "Psalm.38.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.38.1.mp3",
+      "sizeBytes": 5695438,
+      "batch": 19,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-038-v3",
+      "psalm": 38,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 38 (Variation 3)",
+      "filename": "Psalm.38.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.38.2.mp3",
+      "sizeBytes": 9196892,
+      "batch": 19,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-038-v4",
+      "psalm": 38,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 38 (Variation 4)",
+      "filename": "Psalm.38.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.38.3.mp3",
+      "sizeBytes": 9092223,
+      "batch": 19,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "batch": 7,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-013-v1",
+      "psalm": 13,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 13 (Variation 1)",
+      "filename": "Psalm.13.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.13.mp3",
+      "sizeBytes": 2515861,
+      "batch": 7,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-013-v2",
+      "psalm": 13,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 13 (Variation 2)",
+      "filename": "Psalm.13.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.13.1.mp3",
+      "sizeBytes": 4823073,
+      "batch": 7,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-014-v1",
+      "psalm": 14,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 14 (Variation 1)",
+      "filename": "Psalm.14.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.14.mp3",
+      "sizeBytes": 3766358,
+      "batch": 7,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-014-v2",
+      "psalm": 14,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 14 (Variation 2)",
+      "filename": "Psalm.14.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.14.1.mp3",
+      "sizeBytes": 4838039,
+      "batch": 7,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-015-v1",
+      "psalm": 15,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 15 (Variation 1)",
+      "filename": "Psalm.15.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.15.mp3",
+      "sizeBytes": 3228847,
+      "batch": 7,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-015-v2",
+      "psalm": 15,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 15 (Variation 2)",
+      "filename": "Psalm.15.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.15.1.mp3",
+      "sizeBytes": 4249022,
+      "batch": 7,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "batch": 49,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-112-v2",
+      "psalm": 112,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 112 (Variation 2)",
+      "filename": "Psalm.112.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.112.1.mp3",
+      "sizeBytes": 6261983,
+      "batch": 49,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-113-v1",
+      "psalm": 113,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 113 (Variation 1)",
+      "filename": "Psalm.113.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.113.mp3",
+      "sizeBytes": 3563596,
+      "batch": 49,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-113-v2",
+      "psalm": 113,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 113 (Variation 2)",
+      "filename": "Psalm.113.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.113.1.mp3",
+      "sizeBytes": 3148817,
+      "batch": 49,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-114-v1",
+      "psalm": 114,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 114 (Variation 1)",
+      "filename": "Psalm.114.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.114.mp3",
+      "sizeBytes": 3737014,
+      "batch": 49,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-114-v2",
+      "psalm": 114,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 114 (Variation 2)",
+      "filename": "Psalm.114.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.114.1.mp3",
+      "sizeBytes": 2780722,
+      "batch": 49,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-115-v1",
+      "psalm": 115,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 115 (Variation 1)",
+      "filename": "Psalm.115.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.115.mp3",
+      "sizeBytes": 6330581,
+      "batch": 49,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

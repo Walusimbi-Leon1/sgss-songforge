@@ -1,0 +1,90 @@
+{
+  "batch": 39,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-088-v2",
+      "psalm": 88,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 88 (Variation 2)",
+      "filename": "Psalm.88.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.88.1.mp3",
+      "sizeBytes": 6694088,
+      "batch": 39,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-089-v1",
+      "psalm": 89,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 89 (Variation 1)",
+      "filename": "Psalm.89.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.mp3",
+      "sizeBytes": 11061708,
+      "batch": 39,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-089-p1-v1",
+      "psalm": 89,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 89 Part 1 (Variation 1)",
+      "filename": "Psalm.89.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.1.mp3",
+      "sizeBytes": 11272598,
+      "batch": 39,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-089-p2-v1",
+      "psalm": 89,
+      "part": 2,
+      "variation": 1,
+      "title": "Psalm 89 Part 2 (Variation 1)",
+      "filename": "Psalm.89.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.2.mp3",
+      "sizeBytes": 5849206,
+      "batch": 39,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-089-p2-v2",
+      "psalm": 89,
+      "part": 2,
+      "variation": 2,
+      "title": "Psalm 89 Part 2 (Variation 2)",
+      "filename": "Psalm.89.2.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.89.2.1.mp3",
+      "sizeBytes": 7101774,
+      "batch": 39,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-090-v1",
+      "psalm": 90,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 90 (Variation 1)",
+      "filename": "Psalm.90.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.90.mp3",
+      "sizeBytes": 4260166,
+      "batch": 39,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

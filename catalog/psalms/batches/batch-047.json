@@ -1,0 +1,90 @@
+{
+  "batch": 47,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-107-p2-v2",
+      "psalm": 107,
+      "part": 2,
+      "variation": 2,
+      "title": "Psalm 107 Part 2 (Variation 2)",
+      "filename": "Psalm.107.2.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.107.2.1.mp3",
+      "sizeBytes": 6509665,
+      "batch": 47,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-108-v1",
+      "psalm": 108,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 108 (Variation 1)",
+      "filename": "Psalm.108.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.108.mp3",
+      "sizeBytes": 5926828,
+      "batch": 47,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-108-v2",
+      "psalm": 108,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 108 (Variation 2)",
+      "filename": "Psalm.108.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.108.1.mp3",
+      "sizeBytes": 4093422,
+      "batch": 47,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-109-p1-v1",
+      "psalm": 109,
+      "part": 1,
+      "variation": 1,
+      "title": "Psalm 109 Part 1 (Variation 1)",
+      "filename": "Psalm.109.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.109.1.mp3",
+      "sizeBytes": 4992871,
+      "batch": 47,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-109-p1-v2",
+      "psalm": 109,
+      "part": 1,
+      "variation": 2,
+      "title": "Psalm 109 Part 1 (Variation 2)",
+      "filename": "Psalm.109.1.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.109.1.1.mp3",
+      "sizeBytes": 7953394,
+      "batch": 47,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-109-p2-v1",
+      "psalm": 109,
+      "part": 2,
+      "variation": 1,
+      "title": "Psalm 109 Part 2 (Variation 1)",
+      "filename": "Psalm.109.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.109.2.mp3",
+      "sizeBytes": 6731471,
+      "batch": 47,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}

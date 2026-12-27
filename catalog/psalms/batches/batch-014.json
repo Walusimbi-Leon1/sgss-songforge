@@ -1,0 +1,90 @@
+{
+  "batch": 14,
+  "count": 6,
+  "videos": [
+    {
+      "id": "psalm-026-v3",
+      "psalm": 26,
+      "part": null,
+      "variation": 3,
+      "title": "Psalm 26 (Variation 3)",
+      "filename": "Psalm.26.2.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.26.2.mp3",
+      "sizeBytes": 5075129,
+      "batch": 14,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-026-v4",
+      "psalm": 26,
+      "part": null,
+      "variation": 4,
+      "title": "Psalm 26 (Variation 4)",
+      "filename": "Psalm.26.3.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.26.3.mp3",
+      "sizeBytes": 5791513,
+      "batch": 14,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-027-v1",
+      "psalm": 27,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 27 (Variation 1)",
+      "filename": "Psalm.27.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.27.mp3",
+      "sizeBytes": 8730254,
+      "batch": 14,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-027-v2",
+      "psalm": 27,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 27 (Variation 2)",
+      "filename": "Psalm.27.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.27.1.mp3",
+      "sizeBytes": 8407524,
+      "batch": 14,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-028-v1",
+      "psalm": 28,
+      "part": null,
+      "variation": 1,
+      "title": "Psalm 28 (Variation 1)",
+      "filename": "Psalm.28.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.28.mp3",
+      "sizeBytes": 5926741,
+      "batch": 14,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    },
+    {
+      "id": "psalm-028-v2",
+      "psalm": 28,
+      "part": null,
+      "variation": 2,
+      "title": "Psalm 28 (Variation 2)",
+      "filename": "Psalm.28.1.mp3",
+      "url": "https://github.com/Walusimbi-Leon/songs-content/releases/download/Psalm/Psalm.28.1.mp3",
+      "sizeBytes": 5609562,
+      "batch": 14,
+      "image": "",
+      "lyricsPath": "",
+      "status": "pending"
+    }
+  ]
+}
