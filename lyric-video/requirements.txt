@@ -1,0 +1,4 @@
+# Minimal free, offline Python dependencies for lyric-video.
+# Also requires ffmpeg and ffprobe installed on your system PATH.
+Pillow>=10.0.0
+numpy>=1.26.0

@@ -1,0 +1,10 @@
+{
+  "song_title": "Example Starlight Song",
+  "artist": "Your Name",
+  "timing_mode": "auto",
+  "video_size": "1920x1080",
+  "fps": 30,
+  "character": "cat",
+  "color_palette": "auto",
+  "background_style": "gradient_stars"
+}

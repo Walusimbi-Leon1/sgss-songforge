@@ -43,3 +43,11 @@ The release for each song appears under **Releases** (tag `psalm-<n>-<timestamp>
   to keep memory/CPU reasonable.
 - **License**: lyrics are public domain (CC0) from the SGSS site; generated audio
   is yours. ACE-Step is open source (MIT/Apache).
+
+## Animated Lyric Video Maker (`lyric-video/`)
+
+A free, offline, code-only lyric video maker (Python + Pillow + numpy + ffmpeg — no AI video models, no paid APIs, no tokens). It draws shifting color gradients, soft twinkling stars, an optional flat-style cartoon cat that bobs to the beat, and wrapped fading lyrics straight into `ffmpeg`.
+
+- **Guide & settings:** [`lyric-video/README.md`](lyric-video/README.md)
+- **Download release:** [Lyric Video Maker v1.0.0](https://github.com/Walusimbi-Leon1/sgss-songforge/releases/tag/lyric-video-v1.0.0)
+- **GitHub Actions:** run **Actions → Make Animated Lyric Video → Run workflow** (manual trigger only; publishes the MP4 as a GitHub Release without committing video files).

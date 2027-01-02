@@ -1,0 +1,122 @@
+name: Make Animated Lyric Video
+
+# Manual trigger ONLY — never runs automatically on push or schedule.
+# Uses only the built-in GitHub token with the minimum permissions needed
+# to publish the finished MP4 as a GitHub Release. Never commits videos.
+
+on:
+  workflow_dispatch:
+    inputs:
+      song_folder:
+        description: "Path to the song folder inside this repo (e.g. lyric-video/songs/my-song)"
+        required: true
+        type: string
+      video_size:
+        description: "Video size"
+        required: true
+        default: "1920x1080"
+        type: choice
+        options:
+          - 1920x1080
+          - 1280x720
+          - 1080x1920
+      character:
+        description: "Cartoon character overlay"
+        required: true
+        default: "cat"
+        type: choice
+        options:
+          - cat
+          - none
+      color_palette:
+        description: "Color palette name (auto, midnight, sunset, forest, ocean, golden, lavender, rose) or custom seed text"
+        required: false
+        default: "auto"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  render-lyric-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      INPUT_SONG_FOLDER: ${{ inputs.song_folder }}
+      INPUT_VIDEO_SIZE: ${{ inputs.video_size }}
+      INPUT_CHARACTER: ${{ inputs.character }}
+      INPUT_COLOR_PALETTE: ${{ inputs.color_palette }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg, fonts, and Python libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-dejavu-core
+          python3 -m pip install --upgrade pip --quiet
+          python3 -m pip install --quiet -r lyric-video/requirements.txt
+
+      - name: Validate song folder and render MP4
+        id: render
+        run: |
+          python3 - <<'PY'
+          import os, re, json
+          from pathlib import Path
+
+          raw_folder = os.environ["INPUT_SONG_FOLDER"].strip()
+          if not raw_folder:
+              raise SystemExit("ERROR: song_folder input cannot be empty.")
+
+          repo_root = Path(".").resolve()
+          song_path = (repo_root / raw_folder).resolve()
+          if repo_root not in song_path.parents:
+              raise SystemExit(f"ERROR: song_folder must stay inside the repository: {raw_folder}")
+          if not song_path.is_dir():
+              raise SystemExit(f"ERROR: Song folder does not exist: {raw_folder}")
+
+          settings_file = song_path / "settings.json"
+          song_title = song_path.name.replace("-", " ").replace("_", " ").strip().title()
+          if settings_file.is_file():
+              data = json.loads(settings_file.read_text(encoding="utf-8"))
+              if isinstance(data, dict) and str(data.get("song_title") or "").strip():
+                  song_title = str(data["song_title"]).strip()
+
+          slug = re.sub(r"[^A-Za-z0-9._-]+", "-", song_title.lower()).strip("-") or "song"
+          out_dir = Path("/tmp/lyric-video-out")
+          out_dir.mkdir(parents=True, exist_ok=True)
+          out_mp4 = out_dir / f"{slug}-{os.environ['INPUT_VIDEO_SIZE']}.mp4"
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"song_title={song_title}\n")
+              fh.write(f"song_slug={slug}\n")
+              fh.write(f"output_mp4={out_mp4}\n")
+          PY
+
+          python3 lyric-video/make_lyric_video.py "$INPUT_SONG_FOLDER" \
+            --size "$INPUT_VIDEO_SIZE" \
+            --character "$INPUT_CHARACTER" \
+            --palette "${INPUT_COLOR_PALETTE:-auto}" \
+            --output "$(grep '^output_mp4=' "$GITHUB_OUTPUT" | cut -d= -f2-)"
+
+      - name: Publish MP4 as GitHub Release
+        env:
+          SONG_TITLE: ${{ steps.render.outputs.song_title }}
+          SONG_SLUG: ${{ steps.render.outputs.song_slug }}
+          OUTPUT_MP4: ${{ steps.render.outputs.output_mp4 }}
+        run: |
+          STAMP="$(date -u +%Y%m%d-%H%M%S)"
+          TAG="lyric-video-${SONG_SLUG}-${STAMP}"
+          NOTES="Animated lyric video for **${SONG_TITLE}**.\n\n- Size: \`${INPUT_VIDEO_SIZE}\`\n- Character: \`${INPUT_CHARACTER}\`\n- Palette: \`${INPUT_COLOR_PALETTE:-auto}\`\n- Rendered with free, offline code (Python + Pillow + numpy + ffmpeg)."
+          printf "%b\n" "$NOTES" > /tmp/release-notes.md
+          gh release create "$TAG" "$OUTPUT_MP4" \
+            --title "$SONG_TITLE ($INPUT_VIDEO_SIZE)" \
+            --notes-file /tmp/release-notes.md \
+            --latest=false
